@@ -1,0 +1,7 @@
+department_a,task_category_a,department_b,task_category_b,compatible,dependency_rule,notes
+Engineering,Track Geometry,S&T,Signal Inspection,Yes,Parallel if work zones do not conflict,Good candidate for shared traffic block
+Engineering,Turnout Defect,S&T,Point Machine,Conditional,"Engineering first, S&T testing second",Sequential dependency
+Engineering,Rail Crack,TRD,OHE Inspection,Conditional,Separate work zones and electrical safety required,Can share corridor only if safety conditions permit
+S&T,Track Circuit,TRD,OHE Inspection,Conditional,Electrical isolation rules apply,Needs safety-rule check
+Engineering,Ballast Deficiency,Engineering,Track Geometry,Yes,Ballast work before final geometry check,Can bundle
+TRD,OHE,TRD,Cantilever,Yes,Same power block preferred,Strong bundling candidate

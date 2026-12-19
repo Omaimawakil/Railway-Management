@@ -1,0 +1,12 @@
+venv/
+.env
+__pycache__/
+*.pyc
+data/archive/
+data/archive__1_/
+data/ThinkSync_FY2025_26_Complete_CSV_Dataset/
+data/ThinkSync_Jharkhand_FY2025_26_Complete_Dataset/
+unified.zip
+logs/
+.pytest_cache/
+*.zip

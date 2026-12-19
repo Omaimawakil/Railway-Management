@@ -1,0 +1,301 @@
+resource_id,section_id,state,division,zone,district_corridor,origin_station,destination_station,resource_type,department,depot_id,available_from,available_to,quantity,status,skill_or_item
+RES-JH-0001,JH-RNC-010,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Karra,Bano,Material,S&T,DEP-BANO-01,2025-08-01 21:00:00,2025-08-02 01:00:00,14,Available,Axle Counter Module
+RES-JH-0002,JH-RNC-009,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Hatia,Karra,Crew,Engineering,DEP-HTE-01,2025-05-31 10:00:00,2025-05-31 20:00:00,6,Available,Track Maintainer
+RES-JH-0003,JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Machine,Engineering,DEP-SINI-02,2025-08-09 16:00:00,2025-08-09 22:00:00,1,Available,Rail Grinder
+RES-JH-0004,JH-DHN-006,Jharkhand,Dhanbad,East Central Railway,Hazaribagh-Koderma,Hazaribagh Town,Koderma,Machine,Engineering,DEP-HZB-01,2025-08-10 15:00:00,2025-08-11 03:00:00,1,Available,Tamping Machine
+RES-JH-0005,JH-RNC-002,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Namkom,Tool,S&T,DEP-RNC-01,2025-08-31 19:00:00,2025-09-01 06:00:00,1,Available,Testing Kit
+RES-JH-0006,JH-CKP-003,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Gamharia,Sini,Crew,Engineering,DEP-SINI-01,2025-04-10 15:00:00,2025-04-11 00:00:00,16,Available,Track Maintainer
+RES-JH-0007,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Material,S&T,DEP-TATA-01,2025-05-31 04:00:00,2025-05-31 11:00:00,15,Available,Axle Counter Module
+RES-JH-0008,JH-ADA-002,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bokaro Steel City,Chandrapura,Supervisor,Engineering,DEP-BKSC-01,2026-02-07 22:00:00,2026-02-08 03:00:00,1,Available,P-Way Supervisor
+RES-JH-0009,JH-RNC-005,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Muri,Silli,Machine,Engineering,DEP-MURI-01,2025-09-08 06:00:00,2025-09-08 10:00:00,1,Unavailable,Tamping Machine
+RES-JH-0010,JH-RNC-010,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Karra,Bano,Machine,TRD,DEP-BANO-01,2026-03-03 02:00:00,2026-03-03 08:00:00,1,Reserved,Tower Wagon
+RES-JH-0011,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Tool,TRD,DEP-BRWD-01,2026-01-18 03:00:00,2026-01-18 07:00:00,1,Available,OHE Tool Set
+RES-JH-0012,JH-ADA-002,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bokaro Steel City,Chandrapura,Material,S&T,DEP-BKSC-01,2026-03-22 09:00:00,2026-03-22 19:00:00,19,Available,Axle Counter Module
+RES-JH-0013,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Supervisor,S&T,DEP-CKP-01,2025-07-02 10:00:00,2025-07-02 18:00:00,1,Reserved,S&T Supervisor
+RES-JH-0014,JH-CKP-004,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Rajkharsawan,Material,TRD,DEP-SINI-01,2025-09-12 19:00:00,2025-09-13 03:00:00,14,Maintenance,Contact Wire
+RES-JH-0015,JH-CKP-007,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Sonua,Goilkera,Machine,TRD,DEP-CKP-02,2025-12-28 07:00:00,2025-12-28 15:00:00,1,Available,Tower Wagon
+RES-JH-0016,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Material,TRD,DEP-BRKA-01,2025-08-05 21:00:00,2025-08-06 07:00:00,5,Available,Contact Wire
+RES-JH-0017,JH-DHN-007,Jharkhand,Dhanbad,East Central Railway,Ramgarh,Barkakana,Patratu,Supervisor,TRD,DEP-BRKA-01,2026-02-07 15:00:00,2026-02-07 20:00:00,1,Available,TRD Supervisor
+RES-JH-0018,JH-DHN-003,Jharkhand,Dhanbad,East Central Railway,Giridih,Gomoh,Parasnath,Material,S&T,DEP-GMO-01,2025-12-06 09:00:00,2025-12-06 14:00:00,11,Available,Axle Counter Module
+RES-JH-0019,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Supervisor,TRD,DEP-TATA-01,2025-04-10 14:00:00,2025-04-10 22:00:00,1,Maintenance,TRD Supervisor
+RES-JH-0020,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Material,Engineering,DEP-RMT-01,2025-07-18 08:00:00,2025-07-18 13:00:00,10,Available,60kg Rail
+RES-JH-0021,JH-ADA-002,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bokaro Steel City,Chandrapura,Supervisor,Engineering,DEP-BKSC-01,2025-11-17 02:00:00,2025-11-17 11:00:00,1,Available,P-Way Supervisor
+RES-JH-0022,JH-RNC-005,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Muri,Silli,Tool,TRD,DEP-MURI-01,2025-07-15 22:00:00,2025-07-16 09:00:00,1,Maintenance,OHE Tool Set
+RES-JH-0023,JH-CKP-003,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Gamharia,Sini,Supervisor,Engineering,DEP-SINI-01,2025-06-04 11:00:00,2025-06-04 21:00:00,1,Reserved,P-Way Supervisor
+RES-JH-0024,JH-RNC-003,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Namkom,Tatisilwai,Supervisor,S&T,DEP-RNC-01,2026-01-16 17:00:00,2026-01-17 04:00:00,1,Available,S&T Supervisor
+RES-JH-0025,JH-DHN-003,Jharkhand,Dhanbad,East Central Railway,Giridih,Gomoh,Parasnath,Material,S&T,DEP-GMO-01,2025-09-05 08:00:00,2025-09-05 16:00:00,11,Available,Axle Counter Module
+RES-JH-0026,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Material,S&T,DEP-BRKA-01,2025-12-30 18:00:00,2025-12-31 05:00:00,7,Available,Axle Counter Module
+RES-JH-0027,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Machine,TRD,DEP-RMT-01,2025-12-28 07:00:00,2025-12-28 11:00:00,1,Maintenance,Tower Wagon
+RES-JH-0028,JH-CKP-007,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Sonua,Goilkera,Crew,S&T,DEP-CKP-02,2026-02-21 10:00:00,2026-02-21 17:00:00,2,Available,S&T Technician
+RES-JH-0029,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Tool,S&T,DEP-BRKA-01,2025-04-15 00:00:00,2025-04-15 07:00:00,1,Unavailable,Testing Kit
+RES-JH-0030,JH-DHN-001,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Tetulmari,Material,S&T,DEP-DHN-01,2026-01-04 05:00:00,2026-01-04 11:00:00,3,Reserved,Point Machine Spare
+RES-JH-0031,JH-ADA-002,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bokaro Steel City,Chandrapura,Supervisor,TRD,DEP-BKSC-01,2025-07-21 12:00:00,2025-07-21 20:00:00,1,Available,TRD Supervisor
+RES-JH-0032,JH-RNC-005,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Muri,Silli,Crew,Engineering,DEP-MURI-01,2025-08-09 13:00:00,2025-08-09 18:00:00,2,Reserved,Track Maintainer
+RES-JH-0033,JH-CKP-006,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Chakradharpur,Sonua,Material,S&T,DEP-CKP-01,2025-11-09 22:00:00,2025-11-10 04:00:00,11,Available,Axle Counter Module
+RES-JH-0034,JH-DHN-006,Jharkhand,Dhanbad,East Central Railway,Hazaribagh-Koderma,Hazaribagh Town,Koderma,Material,Engineering,DEP-HZB-01,2025-08-02 15:00:00,2025-08-03 02:00:00,6,Available,Sleeper
+RES-JH-0035,JH-RNC-003,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Namkom,Tatisilwai,Tool,S&T,DEP-RNC-01,2025-07-12 10:00:00,2025-07-12 21:00:00,1,Available,Testing Kit
+RES-JH-0036,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Supervisor,TRD,DEP-TATA-01,2025-05-07 03:00:00,2025-05-07 13:00:00,1,Reserved,TRD Supervisor
+RES-JH-0037,JH-DHN-001,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Tetulmari,Material,Engineering,DEP-DHN-01,2025-07-28 00:00:00,2025-07-28 10:00:00,15,Maintenance,60kg Rail
+RES-JH-0038,JH-DHN-004,Jharkhand,Dhanbad,East Central Railway,Giridih-Koderma,Parasnath,Koderma,Material,TRD,DEP-KQR-01,2025-09-13 09:00:00,2025-09-13 19:00:00,9,Reserved,Contact Wire
+RES-JH-0039,JH-RNC-003,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Namkom,Tatisilwai,Material,S&T,DEP-RNC-01,2025-10-30 09:00:00,2025-10-30 13:00:00,6,Available,Point Machine Spare
+RES-JH-0040,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Machine,Engineering,DEP-TATA-01,2025-05-08 10:00:00,2025-05-08 16:00:00,1,Unavailable,Rail Grinder
+RES-JH-0041,JH-RNC-003,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Namkom,Tatisilwai,Machine,TRD,DEP-RNC-01,2025-10-25 04:00:00,2025-10-25 10:00:00,1,Available,Tower Wagon
+RES-JH-0042,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Supervisor,TRD,DEP-RMT-01,2025-08-01 02:00:00,2025-08-01 14:00:00,1,Available,TRD Supervisor
+RES-JH-0043,JH-DHN-007,Jharkhand,Dhanbad,East Central Railway,Ramgarh,Barkakana,Patratu,Tool,TRD,DEP-BRKA-01,2026-03-04 07:00:00,2026-03-04 14:00:00,1,Unavailable,OHE Tool Set
+RES-JH-0044,JH-DHN-002,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Gomoh,Crew,Engineering,DEP-DHN-01,2025-07-11 03:00:00,2025-07-11 10:00:00,16,Reserved,Track Maintainer
+RES-JH-0045,JH-RNC-003,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Namkom,Tatisilwai,Material,S&T,DEP-RNC-01,2025-10-13 15:00:00,2025-10-13 23:00:00,10,Available,Point Machine Spare
+RES-JH-0046,JH-RNC-004,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Tatisilwai,Muri,Material,S&T,DEP-MURI-01,2025-09-12 13:00:00,2025-09-12 22:00:00,14,Reserved,Axle Counter Module
+RES-JH-0047,JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Material,Engineering,DEP-BKSC-01,2025-04-18 21:00:00,2025-04-19 02:00:00,9,Available,60kg Rail
+RES-JH-0048,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Material,S&T,DEP-RMT-01,2026-03-02 15:00:00,2026-03-02 21:00:00,14,Available,Point Machine Spare
+RES-JH-0049,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Material,Engineering,DEP-CKP-01,2025-06-12 03:00:00,2025-06-12 08:00:00,20,Available,60kg Rail
+RES-JH-0050,JH-RNC-010,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Karra,Bano,Supervisor,TRD,DEP-BANO-01,2025-11-26 22:00:00,2025-11-27 09:00:00,1,Available,TRD Supervisor
+RES-JH-0051,JH-RNC-010,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Karra,Bano,Machine,TRD,DEP-BANO-01,2025-08-06 18:00:00,2025-08-07 04:00:00,1,Maintenance,Tower Wagon
+RES-JH-0052,JH-DHN-006,Jharkhand,Dhanbad,East Central Railway,Hazaribagh-Koderma,Hazaribagh Town,Koderma,Supervisor,S&T,DEP-HZB-01,2025-08-30 16:00:00,2025-08-30 22:00:00,1,Available,S&T Supervisor
+RES-JH-0053,JH-RNC-005,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Muri,Silli,Supervisor,TRD,DEP-MURI-01,2025-11-01 20:00:00,2025-11-02 00:00:00,1,Available,TRD Supervisor
+RES-JH-0054,JH-DHN-003,Jharkhand,Dhanbad,East Central Railway,Giridih,Gomoh,Parasnath,Material,S&T,DEP-GMO-01,2025-11-26 04:00:00,2025-11-26 10:00:00,13,Reserved,Point Machine Spare
+RES-JH-0055,JH-RNC-007,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Piska,Lohardaga,Machine,Engineering,DEP-LHD-01,2025-08-25 10:00:00,2025-08-25 15:00:00,1,Available,Rail Grinder
+RES-JH-0056,JH-CKP-007,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Sonua,Goilkera,Material,S&T,DEP-CKP-02,2025-12-31 02:00:00,2025-12-31 09:00:00,16,Available,Axle Counter Module
+RES-JH-0057,JH-DHN-007,Jharkhand,Dhanbad,East Central Railway,Ramgarh,Barkakana,Patratu,Material,S&T,DEP-BRKA-01,2026-01-24 00:00:00,2026-01-24 11:00:00,6,Available,Point Machine Spare
+RES-JH-0058,JH-CKP-001,Jharkhand,Chakradharpur,South Eastern Railway,East Singhbhum,Tatanagar,Adityapur,Tool,TRD,DEP-TATA-01,2026-01-27 23:00:00,2026-01-28 11:00:00,1,Available,OHE Tool Set
+RES-JH-0059,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Tool,S&T,DEP-CKP-01,2025-09-14 05:00:00,2025-09-14 10:00:00,1,Maintenance,Testing Kit
+RES-JH-0060,JH-RNC-003,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Namkom,Tatisilwai,Supervisor,Engineering,DEP-RNC-01,2025-08-04 17:00:00,2025-08-05 00:00:00,1,Maintenance,P-Way Supervisor
+RES-JH-0061,JH-RNC-005,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Muri,Silli,Supervisor,TRD,DEP-MURI-01,2026-02-16 06:00:00,2026-02-16 10:00:00,1,Available,TRD Supervisor
+RES-JH-0062,JH-DHN-009,Jharkhand,Dhanbad,East Central Railway,Palamu-Garhwa,Daltonganj,Garhwa Road,Tool,TRD,DEP-DTO-01,2025-04-03 09:00:00,2025-04-03 20:00:00,1,Reserved,OHE Tool Set
+RES-JH-0063,JH-DHN-010,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Sindri,Crew,TRD,DEP-DHN-02,2025-09-27 10:00:00,2025-09-27 14:00:00,20,Available,OHE Technician
+RES-JH-0064,JH-RNC-004,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Tatisilwai,Muri,Machine,TRD,DEP-MURI-01,2025-09-24 08:00:00,2025-09-24 17:00:00,1,Available,Tower Wagon
+RES-JH-0065,JH-RNC-003,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Namkom,Tatisilwai,Material,S&T,DEP-RNC-01,2026-01-26 15:00:00,2026-01-26 23:00:00,20,Available,Point Machine Spare
+RES-JH-0066,JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Material,Engineering,DEP-BKSC-01,2026-03-11 11:00:00,2026-03-11 20:00:00,4,Maintenance,60kg Rail
+RES-JH-0067,JH-CKP-001,Jharkhand,Chakradharpur,South Eastern Railway,East Singhbhum,Tatanagar,Adityapur,Machine,Engineering,DEP-TATA-01,2025-10-02 07:00:00,2025-10-02 12:00:00,1,Reserved,Rail Grinder
+RES-JH-0068,JH-CKP-001,Jharkhand,Chakradharpur,South Eastern Railway,East Singhbhum,Tatanagar,Adityapur,Tool,S&T,DEP-TATA-01,2026-01-23 09:00:00,2026-01-23 17:00:00,1,Available,Testing Kit
+RES-JH-0069,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Crew,Engineering,DEP-CKP-01,2025-08-17 07:00:00,2025-08-17 16:00:00,8,Maintenance,Track Maintainer
+RES-JH-0070,JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Tool,S&T,DEP-BKSC-01,2025-04-28 17:00:00,2025-04-29 00:00:00,1,Available,Testing Kit
+RES-JH-0071,JH-DHN-002,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Gomoh,Tool,TRD,DEP-DHN-01,2026-02-25 23:00:00,2026-02-26 08:00:00,1,Available,OHE Tool Set
+RES-JH-0072,JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Material,S&T,DEP-BKSC-01,2025-12-21 07:00:00,2025-12-21 17:00:00,5,Reserved,Axle Counter Module
+RES-JH-0073,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Crew,TRD,DEP-BRKA-01,2025-10-14 03:00:00,2025-10-14 10:00:00,16,Available,OHE Technician
+RES-JH-0074,JH-RNC-007,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Piska,Lohardaga,Machine,Engineering,DEP-LHD-01,2025-08-08 04:00:00,2025-08-08 09:00:00,1,Available,Rail Grinder
+RES-JH-0075,JH-RNC-007,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Piska,Lohardaga,Tool,S&T,DEP-LHD-01,2025-11-05 14:00:00,2025-11-05 23:00:00,1,Available,Testing Kit
+RES-JH-0076,JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Crew,TRD,DEP-BKSC-01,2025-07-24 08:00:00,2025-07-24 16:00:00,3,Reserved,OHE Technician
+RES-JH-0077,JH-DHN-001,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Tetulmari,Material,S&T,DEP-DHN-01,2025-12-18 07:00:00,2025-12-18 13:00:00,10,Available,Axle Counter Module
+RES-JH-0078,JH-CKP-004,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Rajkharsawan,Material,TRD,DEP-SINI-01,2025-04-05 05:00:00,2025-04-05 12:00:00,7,Reserved,Contact Wire
+RES-JH-0079,JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Crew,Engineering,DEP-SINI-02,2025-06-16 07:00:00,2025-06-16 14:00:00,14,Available,Track Maintainer
+RES-JH-0080,JH-CKP-007,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Sonua,Goilkera,Supervisor,S&T,DEP-CKP-02,2026-02-09 20:00:00,2026-02-10 06:00:00,1,Available,S&T Supervisor
+RES-JH-0081,JH-DHN-006,Jharkhand,Dhanbad,East Central Railway,Hazaribagh-Koderma,Hazaribagh Town,Koderma,Material,S&T,DEP-HZB-01,2025-08-04 23:00:00,2025-08-05 03:00:00,7,Maintenance,Axle Counter Module
+RES-JH-0082,JH-DHN-009,Jharkhand,Dhanbad,East Central Railway,Palamu-Garhwa,Daltonganj,Garhwa Road,Tool,S&T,DEP-DTO-01,2025-09-02 15:00:00,2025-09-03 00:00:00,1,Reserved,Testing Kit
+RES-JH-0083,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Machine,TRD,DEP-CKP-01,2025-09-21 08:00:00,2025-09-21 20:00:00,1,Available,Tower Wagon
+RES-JH-0084,JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Material,S&T,DEP-SINI-02,2025-06-16 10:00:00,2025-06-16 21:00:00,20,Available,Axle Counter Module
+RES-JH-0085,JH-RNC-007,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Piska,Lohardaga,Machine,Engineering,DEP-LHD-01,2025-11-19 05:00:00,2025-11-19 13:00:00,1,Available,Rail Grinder
+RES-JH-0086,JH-RNC-002,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Namkom,Tool,S&T,DEP-RNC-01,2026-01-24 09:00:00,2026-01-24 14:00:00,1,Maintenance,Testing Kit
+RES-JH-0087,JH-ADA-003,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bhojudih,Chandrapura,Material,S&T,DEP-BJE-01,2025-09-20 23:00:00,2025-09-21 10:00:00,3,Available,Axle Counter Module
+RES-JH-0088,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Tool,TRD,DEP-RMT-01,2025-08-04 02:00:00,2025-08-04 08:00:00,1,Available,OHE Tool Set
+RES-JH-0089,JH-DHN-009,Jharkhand,Dhanbad,East Central Railway,Palamu-Garhwa,Daltonganj,Garhwa Road,Material,S&T,DEP-DTO-01,2025-04-16 04:00:00,2025-04-16 12:00:00,6,Available,Point Machine Spare
+RES-JH-0090,JH-RNC-003,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Namkom,Tatisilwai,Supervisor,TRD,DEP-RNC-01,2025-08-09 20:00:00,2025-08-10 02:00:00,1,Available,TRD Supervisor
+RES-JH-0091,JH-DHN-001,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Tetulmari,Supervisor,Engineering,DEP-DHN-01,2025-06-22 05:00:00,2025-06-22 16:00:00,1,Available,P-Way Supervisor
+RES-JH-0092,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Machine,Engineering,DEP-BRWD-01,2026-01-03 13:00:00,2026-01-03 21:00:00,1,Available,Rail Grinder
+RES-JH-0093,JH-RNC-006,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Ranchi,Piska,Tool,S&T,DEP-RNC-02,2025-04-08 02:00:00,2025-04-08 11:00:00,1,Reserved,Testing Kit
+RES-JH-0094,JH-DHN-009,Jharkhand,Dhanbad,East Central Railway,Palamu-Garhwa,Daltonganj,Garhwa Road,Supervisor,S&T,DEP-DTO-01,2025-04-01 18:00:00,2025-04-02 02:00:00,1,Reserved,S&T Supervisor
+RES-JH-0095,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Supervisor,TRD,DEP-BRWD-01,2025-04-16 22:00:00,2025-04-17 02:00:00,1,Reserved,TRD Supervisor
+RES-JH-0096,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Material,TRD,DEP-BRWD-01,2026-01-26 11:00:00,2026-01-26 21:00:00,4,Available,Contact Wire
+RES-JH-0097,JH-RNC-004,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Tatisilwai,Muri,Crew,S&T,DEP-MURI-01,2025-10-18 02:00:00,2025-10-18 10:00:00,5,Reserved,S&T Technician
+RES-JH-0098,JH-CKP-001,Jharkhand,Chakradharpur,South Eastern Railway,East Singhbhum,Tatanagar,Adityapur,Supervisor,Engineering,DEP-TATA-01,2025-07-05 05:00:00,2025-07-05 10:00:00,1,Available,P-Way Supervisor
+RES-JH-0099,JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Material,S&T,DEP-SINI-02,2025-08-11 09:00:00,2025-08-11 14:00:00,14,Available,Axle Counter Module
+RES-JH-0100,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Supervisor,Engineering,DEP-BRKA-01,2025-10-11 06:00:00,2025-10-11 16:00:00,1,Unavailable,P-Way Supervisor
+RES-JH-0101,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Crew,S&T,DEP-BRKA-01,2025-07-17 01:00:00,2025-07-17 11:00:00,7,Available,S&T Technician
+RES-JH-0102,JH-DHN-006,Jharkhand,Dhanbad,East Central Railway,Hazaribagh-Koderma,Hazaribagh Town,Koderma,Crew,Engineering,DEP-HZB-01,2026-02-08 18:00:00,2026-02-08 22:00:00,4,Available,Track Maintainer
+RES-JH-0103,JH-DHN-007,Jharkhand,Dhanbad,East Central Railway,Ramgarh,Barkakana,Patratu,Supervisor,S&T,DEP-BRKA-01,2026-02-25 16:00:00,2026-02-26 00:00:00,1,Reserved,S&T Supervisor
+RES-JH-0104,JH-DHN-007,Jharkhand,Dhanbad,East Central Railway,Ramgarh,Barkakana,Patratu,Supervisor,Engineering,DEP-BRKA-01,2025-09-19 22:00:00,2025-09-20 03:00:00,1,Available,P-Way Supervisor
+RES-JH-0105,JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Crew,S&T,DEP-BKSC-01,2025-06-21 10:00:00,2025-06-21 14:00:00,18,Reserved,S&T Technician
+RES-JH-0106,JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Material,S&T,DEP-SINI-02,2025-09-20 21:00:00,2025-09-21 08:00:00,20,Maintenance,Point Machine Spare
+RES-JH-0107,JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Machine,TRD,DEP-BKSC-01,2025-04-21 21:00:00,2025-04-22 07:00:00,1,Reserved,Tower Wagon
+RES-JH-0108,JH-RNC-001,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Hatia,Crew,Engineering,DEP-RNC-01,2025-07-09 01:00:00,2025-07-09 11:00:00,9,Available,Track Maintainer
+RES-JH-0109,JH-CKP-007,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Sonua,Goilkera,Supervisor,Engineering,DEP-CKP-02,2025-04-23 00:00:00,2025-04-23 06:00:00,1,Available,P-Way Supervisor
+RES-JH-0110,JH-RNC-002,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Namkom,Crew,S&T,DEP-RNC-01,2025-07-10 11:00:00,2025-07-10 19:00:00,13,Available,S&T Technician
+RES-JH-0111,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Supervisor,Engineering,DEP-CKP-01,2026-03-26 23:00:00,2026-03-27 03:00:00,1,Available,P-Way Supervisor
+RES-JH-0112,JH-ADA-004,Jharkhand,Adra,South Eastern Railway,Bokaro-Saraikela-Kharsawan,Bokaro Steel City,Chandil,Tool,TRD,DEP-BKSC-02,2025-12-27 08:00:00,2025-12-27 16:00:00,1,Available,OHE Tool Set
+RES-JH-0113,JH-RNC-005,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Muri,Silli,Supervisor,S&T,DEP-MURI-01,2025-10-12 21:00:00,2025-10-13 03:00:00,1,Available,S&T Supervisor
+RES-JH-0114,JH-RNC-009,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Hatia,Karra,Tool,S&T,DEP-HTE-01,2025-08-10 01:00:00,2025-08-10 05:00:00,1,Reserved,Testing Kit
+RES-JH-0115,JH-CKP-007,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Sonua,Goilkera,Machine,TRD,DEP-CKP-02,2025-09-09 19:00:00,2025-09-09 23:00:00,1,Available,Tower Wagon
+RES-JH-0116,JH-CKP-003,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Gamharia,Sini,Material,S&T,DEP-SINI-01,2025-09-23 15:00:00,2025-09-23 21:00:00,5,Available,Axle Counter Module
+RES-JH-0117,JH-CKP-006,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Chakradharpur,Sonua,Material,Engineering,DEP-CKP-01,2025-07-04 13:00:00,2025-07-05 01:00:00,2,Unavailable,60kg Rail
+RES-JH-0118,JH-CKP-006,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Chakradharpur,Sonua,Tool,S&T,DEP-CKP-01,2026-01-21 08:00:00,2026-01-21 16:00:00,1,Available,Testing Kit
+RES-JH-0119,JH-RNC-002,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Namkom,Tool,S&T,DEP-RNC-01,2025-12-06 18:00:00,2025-12-07 01:00:00,1,Available,Testing Kit
+RES-JH-0120,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Machine,TRD,DEP-BRKA-01,2025-11-16 11:00:00,2025-11-16 17:00:00,1,Unavailable,Tower Wagon
+RES-JH-0121,JH-RNC-004,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Tatisilwai,Muri,Supervisor,Engineering,DEP-MURI-01,2025-10-28 03:00:00,2025-10-28 08:00:00,1,Available,P-Way Supervisor
+RES-JH-0122,JH-DHN-001,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Tetulmari,Machine,Engineering,DEP-DHN-01,2025-11-17 14:00:00,2025-11-17 20:00:00,1,Available,Rail Grinder
+RES-JH-0123,JH-DHN-010,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Sindri,Material,Engineering,DEP-DHN-02,2025-05-05 09:00:00,2025-05-05 16:00:00,11,Available,60kg Rail
+RES-JH-0124,JH-DHN-006,Jharkhand,Dhanbad,East Central Railway,Hazaribagh-Koderma,Hazaribagh Town,Koderma,Supervisor,S&T,DEP-HZB-01,2025-05-20 04:00:00,2025-05-20 13:00:00,1,Reserved,S&T Supervisor
+RES-JH-0125,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Crew,S&T,DEP-BRWD-01,2025-05-27 21:00:00,2025-05-28 01:00:00,16,Available,S&T Technician
+RES-JH-0126,JH-RNC-001,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Hatia,Tool,TRD,DEP-RNC-01,2025-11-06 00:00:00,2025-11-06 06:00:00,1,Available,OHE Tool Set
+RES-JH-0127,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Crew,TRD,DEP-BRWD-01,2025-08-08 20:00:00,2025-08-09 04:00:00,7,Maintenance,OHE Technician
+RES-JH-0128,JH-RNC-006,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Ranchi,Piska,Tool,S&T,DEP-RNC-02,2026-01-30 12:00:00,2026-01-30 19:00:00,1,Available,Testing Kit
+RES-JH-0129,JH-ADA-004,Jharkhand,Adra,South Eastern Railway,Bokaro-Saraikela-Kharsawan,Bokaro Steel City,Chandil,Crew,TRD,DEP-BKSC-02,2025-12-15 20:00:00,2025-12-16 07:00:00,3,Reserved,OHE Technician
+RES-JH-0130,JH-RNC-010,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Karra,Bano,Tool,S&T,DEP-BANO-01,2026-02-18 04:00:00,2026-02-18 14:00:00,1,Available,Testing Kit
+RES-JH-0131,JH-CKP-001,Jharkhand,Chakradharpur,South Eastern Railway,East Singhbhum,Tatanagar,Adityapur,Crew,S&T,DEP-TATA-01,2025-11-15 01:00:00,2025-11-15 11:00:00,7,Reserved,S&T Technician
+RES-JH-0132,JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Supervisor,Engineering,DEP-SINI-02,2025-08-13 13:00:00,2025-08-13 18:00:00,1,Maintenance,P-Way Supervisor
+RES-JH-0133,JH-RNC-003,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Namkom,Tatisilwai,Material,S&T,DEP-RNC-01,2025-10-24 06:00:00,2025-10-24 11:00:00,17,Available,Point Machine Spare
+RES-JH-0134,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Crew,S&T,DEP-RMT-01,2025-05-18 07:00:00,2025-05-18 14:00:00,6,Available,S&T Technician
+RES-JH-0135,JH-RNC-002,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Namkom,Material,S&T,DEP-RNC-01,2025-05-13 05:00:00,2025-05-13 13:00:00,19,Available,Point Machine Spare
+RES-JH-0136,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Machine,TRD,DEP-CKP-01,2025-11-24 12:00:00,2025-11-25 00:00:00,1,Reserved,Tower Wagon
+RES-JH-0137,JH-RNC-005,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Muri,Silli,Material,Engineering,DEP-MURI-01,2025-08-23 10:00:00,2025-08-23 22:00:00,6,Available,60kg Rail
+RES-JH-0138,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Crew,TRD,DEP-RMT-01,2025-12-04 23:00:00,2025-12-05 06:00:00,11,Maintenance,OHE Technician
+RES-JH-0139,JH-RNC-005,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Muri,Silli,Crew,Engineering,DEP-MURI-01,2025-09-21 21:00:00,2025-09-22 09:00:00,13,Available,Track Maintainer
+RES-JH-0140,JH-DHN-001,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Tetulmari,Crew,Engineering,DEP-DHN-01,2025-08-18 07:00:00,2025-08-18 13:00:00,17,Reserved,Track Maintainer
+RES-JH-0141,JH-DHN-002,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Gomoh,Machine,TRD,DEP-DHN-01,2025-05-26 09:00:00,2025-05-26 18:00:00,1,Maintenance,Tower Wagon
+RES-JH-0142,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Material,Engineering,DEP-BRWD-01,2025-12-12 12:00:00,2025-12-12 19:00:00,9,Reserved,Sleeper
+RES-JH-0143,JH-ADA-002,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bokaro Steel City,Chandrapura,Supervisor,S&T,DEP-BKSC-01,2025-10-26 15:00:00,2025-10-27 03:00:00,1,Available,S&T Supervisor
+RES-JH-0144,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Crew,Engineering,DEP-BRKA-01,2025-08-12 07:00:00,2025-08-12 15:00:00,4,Reserved,Track Maintainer
+RES-JH-0145,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Crew,TRD,DEP-BRKA-01,2025-09-09 12:00:00,2025-09-09 17:00:00,4,Available,OHE Technician
+RES-JH-0146,JH-ADA-003,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bhojudih,Chandrapura,Material,Engineering,DEP-BJE-01,2025-06-05 10:00:00,2025-06-05 18:00:00,12,Unavailable,60kg Rail
+RES-JH-0147,JH-DHN-007,Jharkhand,Dhanbad,East Central Railway,Ramgarh,Barkakana,Patratu,Crew,S&T,DEP-BRKA-01,2025-05-31 06:00:00,2025-05-31 16:00:00,10,Maintenance,S&T Technician
+RES-JH-0148,JH-RNC-004,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Tatisilwai,Muri,Material,S&T,DEP-MURI-01,2025-09-05 14:00:00,2025-09-05 22:00:00,18,Available,Axle Counter Module
+RES-JH-0149,JH-CKP-003,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Gamharia,Sini,Material,S&T,DEP-SINI-01,2025-04-19 04:00:00,2025-04-19 10:00:00,11,Available,Axle Counter Module
+RES-JH-0150,JH-CKP-001,Jharkhand,Chakradharpur,South Eastern Railway,East Singhbhum,Tatanagar,Adityapur,Machine,Engineering,DEP-TATA-01,2026-01-21 09:00:00,2026-01-21 18:00:00,1,Reserved,Rail Grinder
+RES-JH-0151,JH-RNC-001,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Hatia,Material,S&T,DEP-RNC-01,2026-03-16 13:00:00,2026-03-17 01:00:00,12,Maintenance,Point Machine Spare
+RES-JH-0152,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Material,S&T,DEP-CKP-01,2026-02-03 05:00:00,2026-02-03 13:00:00,16,Available,Point Machine Spare
+RES-JH-0153,JH-ADA-003,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bhojudih,Chandrapura,Tool,S&T,DEP-BJE-01,2025-06-05 07:00:00,2025-06-05 19:00:00,1,Available,Testing Kit
+RES-JH-0154,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Supervisor,TRD,DEP-RMT-01,2025-05-24 14:00:00,2025-05-24 21:00:00,1,Available,TRD Supervisor
+RES-JH-0155,JH-ADA-003,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bhojudih,Chandrapura,Machine,TRD,DEP-BJE-01,2025-08-24 15:00:00,2025-08-24 22:00:00,1,Available,Tower Wagon
+RES-JH-0156,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Material,S&T,DEP-BRWD-01,2025-10-27 00:00:00,2025-10-27 12:00:00,2,Available,Point Machine Spare
+RES-JH-0157,JH-ADA-003,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bhojudih,Chandrapura,Material,Engineering,DEP-BJE-01,2025-11-18 23:00:00,2025-11-19 06:00:00,17,Available,60kg Rail
+RES-JH-0158,JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Material,TRD,DEP-BKSC-01,2025-08-20 06:00:00,2025-08-20 13:00:00,15,Available,Contact Wire
+RES-JH-0159,JH-DHN-009,Jharkhand,Dhanbad,East Central Railway,Palamu-Garhwa,Daltonganj,Garhwa Road,Material,S&T,DEP-DTO-01,2025-11-13 16:00:00,2025-11-13 20:00:00,13,Available,Axle Counter Module
+RES-JH-0160,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Crew,Engineering,DEP-CKP-01,2025-09-05 10:00:00,2025-09-05 22:00:00,12,Available,Track Maintainer
+RES-JH-0161,JH-ADA-004,Jharkhand,Adra,South Eastern Railway,Bokaro-Saraikela-Kharsawan,Bokaro Steel City,Chandil,Material,S&T,DEP-BKSC-02,2026-01-07 12:00:00,2026-01-07 22:00:00,12,Unavailable,Axle Counter Module
+RES-JH-0162,JH-DHN-003,Jharkhand,Dhanbad,East Central Railway,Giridih,Gomoh,Parasnath,Supervisor,S&T,DEP-GMO-01,2025-12-23 20:00:00,2025-12-24 01:00:00,1,Available,S&T Supervisor
+RES-JH-0163,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Supervisor,TRD,DEP-BRWD-01,2026-01-25 21:00:00,2026-01-26 05:00:00,1,Maintenance,TRD Supervisor
+RES-JH-0164,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Supervisor,TRD,DEP-CKP-01,2026-02-09 08:00:00,2026-02-09 12:00:00,1,Unavailable,TRD Supervisor
+RES-JH-0165,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Machine,TRD,DEP-RMT-01,2025-04-20 10:00:00,2025-04-20 18:00:00,1,Maintenance,Tower Wagon
+RES-JH-0166,JH-DHN-001,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Tetulmari,Material,TRD,DEP-DHN-01,2025-09-27 19:00:00,2025-09-28 05:00:00,6,Available,Contact Wire
+RES-JH-0167,JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Material,S&T,DEP-BKSC-01,2025-05-05 11:00:00,2025-05-05 23:00:00,20,Maintenance,Point Machine Spare
+RES-JH-0168,JH-DHN-004,Jharkhand,Dhanbad,East Central Railway,Giridih-Koderma,Parasnath,Koderma,Machine,Engineering,DEP-KQR-01,2025-05-02 12:00:00,2025-05-02 18:00:00,1,Available,Tamping Machine
+RES-JH-0169,JH-RNC-001,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Hatia,Supervisor,Engineering,DEP-RNC-01,2025-06-16 07:00:00,2025-06-16 14:00:00,1,Reserved,P-Way Supervisor
+RES-JH-0170,JH-RNC-002,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Namkom,Supervisor,Engineering,DEP-RNC-01,2026-01-13 21:00:00,2026-01-14 08:00:00,1,Available,P-Way Supervisor
+RES-JH-0171,JH-RNC-006,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Ranchi,Piska,Machine,Engineering,DEP-RNC-02,2025-10-08 02:00:00,2025-10-08 08:00:00,1,Available,Rail Grinder
+RES-JH-0172,JH-RNC-010,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Karra,Bano,Supervisor,TRD,DEP-BANO-01,2025-11-21 07:00:00,2025-11-21 17:00:00,1,Reserved,TRD Supervisor
+RES-JH-0173,JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Tool,S&T,DEP-SINI-02,2025-10-05 18:00:00,2025-10-06 00:00:00,1,Available,Testing Kit
+RES-JH-0174,JH-RNC-006,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Ranchi,Piska,Material,S&T,DEP-RNC-02,2025-10-21 13:00:00,2025-10-22 01:00:00,19,Available,Axle Counter Module
+RES-JH-0175,JH-CKP-004,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Rajkharsawan,Machine,Engineering,DEP-SINI-01,2025-04-20 18:00:00,2025-04-20 23:00:00,1,Available,Tamping Machine
+RES-JH-0176,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Supervisor,S&T,DEP-BRKA-01,2026-01-14 05:00:00,2026-01-14 14:00:00,1,Available,S&T Supervisor
+RES-JH-0177,JH-DHN-009,Jharkhand,Dhanbad,East Central Railway,Palamu-Garhwa,Daltonganj,Garhwa Road,Supervisor,TRD,DEP-DTO-01,2025-07-30 00:00:00,2025-07-30 11:00:00,1,Available,TRD Supervisor
+RES-JH-0178,JH-RNC-002,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Namkom,Material,S&T,DEP-RNC-01,2025-09-21 04:00:00,2025-09-21 11:00:00,11,Available,Axle Counter Module
+RES-JH-0179,JH-RNC-010,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Karra,Bano,Material,S&T,DEP-BANO-01,2026-03-26 15:00:00,2026-03-26 21:00:00,4,Available,Point Machine Spare
+RES-JH-0180,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Material,TRD,DEP-BRWD-01,2025-09-13 05:00:00,2025-09-13 17:00:00,8,Available,Contact Wire
+RES-JH-0181,JH-DHN-004,Jharkhand,Dhanbad,East Central Railway,Giridih-Koderma,Parasnath,Koderma,Material,S&T,DEP-KQR-01,2025-11-08 04:00:00,2025-11-08 11:00:00,11,Available,Axle Counter Module
+RES-JH-0182,JH-RNC-007,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Piska,Lohardaga,Crew,Engineering,DEP-LHD-01,2025-09-05 21:00:00,2025-09-06 09:00:00,11,Available,Track Maintainer
+RES-JH-0183,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Material,S&T,DEP-BRKA-01,2026-03-03 18:00:00,2026-03-04 04:00:00,18,Available,Axle Counter Module
+RES-JH-0184,JH-DHN-002,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Gomoh,Material,Engineering,DEP-DHN-01,2025-07-11 10:00:00,2025-07-11 21:00:00,14,Available,Sleeper
+RES-JH-0185,JH-DHN-010,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Sindri,Crew,S&T,DEP-DHN-02,2026-03-10 23:00:00,2026-03-11 08:00:00,6,Reserved,S&T Technician
+RES-JH-0186,JH-RNC-002,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Namkom,Crew,TRD,DEP-RNC-01,2025-04-18 08:00:00,2025-04-18 19:00:00,12,Available,OHE Technician
+RES-JH-0187,JH-ADA-003,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bhojudih,Chandrapura,Tool,S&T,DEP-BJE-01,2025-06-07 07:00:00,2025-06-07 16:00:00,1,Available,Testing Kit
+RES-JH-0188,JH-ADA-002,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bokaro Steel City,Chandrapura,Crew,Engineering,DEP-BKSC-01,2025-11-05 21:00:00,2025-11-06 06:00:00,2,Reserved,Track Maintainer
+RES-JH-0189,JH-RNC-006,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Ranchi,Piska,Material,S&T,DEP-RNC-02,2026-01-31 17:00:00,2026-01-31 22:00:00,5,Available,Point Machine Spare
+RES-JH-0190,JH-CKP-001,Jharkhand,Chakradharpur,South Eastern Railway,East Singhbhum,Tatanagar,Adityapur,Tool,S&T,DEP-TATA-01,2026-01-22 00:00:00,2026-01-22 10:00:00,1,Maintenance,Testing Kit
+RES-JH-0191,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Crew,Engineering,DEP-TATA-01,2025-10-13 08:00:00,2025-10-13 14:00:00,6,Available,Track Maintainer
+RES-JH-0192,JH-RNC-007,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Piska,Lohardaga,Material,Engineering,DEP-LHD-01,2025-05-05 12:00:00,2025-05-05 22:00:00,10,Available,60kg Rail
+RES-JH-0193,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Machine,Engineering,DEP-CKP-01,2025-10-29 20:00:00,2025-10-30 00:00:00,1,Maintenance,Rail Grinder
+RES-JH-0194,JH-DHN-009,Jharkhand,Dhanbad,East Central Railway,Palamu-Garhwa,Daltonganj,Garhwa Road,Supervisor,Engineering,DEP-DTO-01,2025-05-10 11:00:00,2025-05-10 15:00:00,1,Available,P-Way Supervisor
+RES-JH-0195,JH-DHN-010,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Sindri,Material,S&T,DEP-DHN-02,2025-05-06 19:00:00,2025-05-07 07:00:00,17,Maintenance,Point Machine Spare
+RES-JH-0196,JH-DHN-009,Jharkhand,Dhanbad,East Central Railway,Palamu-Garhwa,Daltonganj,Garhwa Road,Tool,S&T,DEP-DTO-01,2025-12-16 10:00:00,2025-12-16 17:00:00,1,Maintenance,Testing Kit
+RES-JH-0197,JH-CKP-001,Jharkhand,Chakradharpur,South Eastern Railway,East Singhbhum,Tatanagar,Adityapur,Material,Engineering,DEP-TATA-01,2025-07-11 18:00:00,2025-07-11 23:00:00,14,Available,60kg Rail
+RES-JH-0198,JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Material,TRD,DEP-SINI-02,2025-11-09 22:00:00,2025-11-10 06:00:00,3,Available,Contact Wire
+RES-JH-0199,JH-CKP-006,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Chakradharpur,Sonua,Crew,S&T,DEP-CKP-01,2026-01-26 01:00:00,2026-01-26 08:00:00,20,Available,S&T Technician
+RES-JH-0200,JH-DHN-002,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Gomoh,Supervisor,TRD,DEP-DHN-01,2026-01-17 04:00:00,2026-01-17 13:00:00,1,Available,TRD Supervisor
+RES-JH-0201,JH-CKP-007,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Sonua,Goilkera,Supervisor,TRD,DEP-CKP-02,2025-04-05 01:00:00,2025-04-05 06:00:00,1,Unavailable,TRD Supervisor
+RES-JH-0202,JH-RNC-010,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Karra,Bano,Material,TRD,DEP-BANO-01,2025-10-08 14:00:00,2025-10-09 02:00:00,5,Available,Contact Wire
+RES-JH-0203,JH-DHN-007,Jharkhand,Dhanbad,East Central Railway,Ramgarh,Barkakana,Patratu,Supervisor,Engineering,DEP-BRKA-01,2025-09-22 04:00:00,2025-09-22 11:00:00,1,Available,P-Way Supervisor
+RES-JH-0204,JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Supervisor,Engineering,DEP-SINI-02,2025-10-07 03:00:00,2025-10-07 13:00:00,1,Available,P-Way Supervisor
+RES-JH-0205,JH-CKP-001,Jharkhand,Chakradharpur,South Eastern Railway,East Singhbhum,Tatanagar,Adityapur,Machine,Engineering,DEP-TATA-01,2026-03-22 16:00:00,2026-03-23 03:00:00,1,Available,Rail Grinder
+RES-JH-0206,JH-CKP-007,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Sonua,Goilkera,Material,S&T,DEP-CKP-02,2025-08-29 17:00:00,2025-08-30 04:00:00,5,Available,Axle Counter Module
+RES-JH-0207,JH-DHN-002,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Gomoh,Material,TRD,DEP-DHN-01,2025-08-29 06:00:00,2025-08-29 17:00:00,11,Available,Contact Wire
+RES-JH-0208,JH-DHN-001,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Tetulmari,Tool,TRD,DEP-DHN-01,2025-12-10 12:00:00,2025-12-10 19:00:00,1,Maintenance,OHE Tool Set
+RES-JH-0209,JH-RNC-001,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Hatia,Supervisor,S&T,DEP-RNC-01,2026-01-16 21:00:00,2026-01-17 02:00:00,1,Available,S&T Supervisor
+RES-JH-0210,JH-DHN-009,Jharkhand,Dhanbad,East Central Railway,Palamu-Garhwa,Daltonganj,Garhwa Road,Material,S&T,DEP-DTO-01,2026-02-10 08:00:00,2026-02-10 13:00:00,6,Unavailable,Point Machine Spare
+RES-JH-0211,JH-DHN-003,Jharkhand,Dhanbad,East Central Railway,Giridih,Gomoh,Parasnath,Machine,Engineering,DEP-GMO-01,2025-06-12 09:00:00,2025-06-12 20:00:00,1,Available,Tamping Machine
+RES-JH-0212,JH-DHN-006,Jharkhand,Dhanbad,East Central Railway,Hazaribagh-Koderma,Hazaribagh Town,Koderma,Crew,S&T,DEP-HZB-01,2025-12-10 12:00:00,2025-12-10 20:00:00,12,Available,S&T Technician
+RES-JH-0213,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Supervisor,S&T,DEP-RMT-01,2026-02-01 09:00:00,2026-02-01 16:00:00,1,Available,S&T Supervisor
+RES-JH-0214,JH-CKP-003,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Gamharia,Sini,Material,Engineering,DEP-SINI-01,2025-06-02 05:00:00,2025-06-02 12:00:00,2,Available,Sleeper
+RES-JH-0215,JH-RNC-005,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Muri,Silli,Material,TRD,DEP-MURI-01,2026-03-20 02:00:00,2026-03-20 14:00:00,3,Available,Contact Wire
+RES-JH-0216,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Machine,TRD,DEP-RMT-01,2025-12-27 14:00:00,2025-12-27 19:00:00,1,Available,Tower Wagon
+RES-JH-0217,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Supervisor,TRD,DEP-TATA-01,2026-03-10 07:00:00,2026-03-10 11:00:00,1,Reserved,TRD Supervisor
+RES-JH-0218,JH-DHN-004,Jharkhand,Dhanbad,East Central Railway,Giridih-Koderma,Parasnath,Koderma,Material,TRD,DEP-KQR-01,2025-07-08 23:00:00,2025-07-09 06:00:00,11,Available,Contact Wire
+RES-JH-0219,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Machine,Engineering,DEP-BRKA-01,2025-07-14 05:00:00,2025-07-14 10:00:00,1,Available,Rail Grinder
+RES-JH-0220,JH-ADA-003,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bhojudih,Chandrapura,Material,TRD,DEP-BJE-01,2025-08-27 06:00:00,2025-08-27 18:00:00,4,Available,Contact Wire
+RES-JH-0221,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Crew,Engineering,DEP-CKP-01,2025-08-22 08:00:00,2025-08-22 18:00:00,4,Available,Track Maintainer
+RES-JH-0222,JH-DHN-003,Jharkhand,Dhanbad,East Central Railway,Giridih,Gomoh,Parasnath,Machine,Engineering,DEP-GMO-01,2025-12-26 06:00:00,2025-12-26 12:00:00,1,Available,Rail Grinder
+RES-JH-0223,JH-RNC-010,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Karra,Bano,Material,S&T,DEP-BANO-01,2026-03-11 06:00:00,2026-03-11 13:00:00,15,Available,Point Machine Spare
+RES-JH-0224,JH-CKP-004,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Rajkharsawan,Machine,Engineering,DEP-SINI-01,2025-05-12 22:00:00,2025-05-13 05:00:00,1,Available,Rail Grinder
+RES-JH-0225,JH-RNC-004,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Tatisilwai,Muri,Material,Engineering,DEP-MURI-01,2025-06-22 08:00:00,2025-06-22 15:00:00,7,Available,60kg Rail
+RES-JH-0226,JH-RNC-002,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Namkom,Crew,Engineering,DEP-RNC-01,2025-04-13 02:00:00,2025-04-13 07:00:00,11,Available,Track Maintainer
+RES-JH-0227,JH-DHN-004,Jharkhand,Dhanbad,East Central Railway,Giridih-Koderma,Parasnath,Koderma,Material,TRD,DEP-KQR-01,2025-05-07 21:00:00,2025-05-08 01:00:00,19,Maintenance,Contact Wire
+RES-JH-0228,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Tool,TRD,DEP-TATA-01,2026-02-13 00:00:00,2026-02-13 08:00:00,1,Available,OHE Tool Set
+RES-JH-0229,JH-RNC-007,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Piska,Lohardaga,Machine,Engineering,DEP-LHD-01,2026-03-08 12:00:00,2026-03-08 18:00:00,1,Available,Rail Grinder
+RES-JH-0230,JH-RNC-002,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Namkom,Material,TRD,DEP-RNC-01,2026-02-09 19:00:00,2026-02-10 07:00:00,19,Reserved,Contact Wire
+RES-JH-0231,JH-DHN-002,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Gomoh,Supervisor,TRD,DEP-DHN-01,2025-11-02 03:00:00,2025-11-02 11:00:00,1,Available,TRD Supervisor
+RES-JH-0232,JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Supervisor,S&T,DEP-SINI-02,2025-07-05 22:00:00,2025-07-06 10:00:00,1,Available,S&T Supervisor
+RES-JH-0233,JH-RNC-001,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Hatia,Material,TRD,DEP-RNC-01,2025-11-04 15:00:00,2025-11-05 03:00:00,12,Available,Contact Wire
+RES-JH-0234,JH-CKP-003,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Gamharia,Sini,Tool,TRD,DEP-SINI-01,2025-06-04 15:00:00,2025-06-05 03:00:00,1,Available,OHE Tool Set
+RES-JH-0235,JH-RNC-007,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Piska,Lohardaga,Material,TRD,DEP-LHD-01,2025-08-16 13:00:00,2025-08-17 01:00:00,2,Available,Contact Wire
+RES-JH-0236,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Crew,S&T,DEP-RMT-01,2025-05-05 13:00:00,2025-05-05 19:00:00,3,Available,S&T Technician
+RES-JH-0237,JH-DHN-004,Jharkhand,Dhanbad,East Central Railway,Giridih-Koderma,Parasnath,Koderma,Machine,TRD,DEP-KQR-01,2025-06-13 21:00:00,2025-06-14 09:00:00,1,Available,Tower Wagon
+RES-JH-0238,JH-CKP-003,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Gamharia,Sini,Tool,TRD,DEP-SINI-01,2025-04-15 04:00:00,2025-04-15 12:00:00,1,Available,OHE Tool Set
+RES-JH-0239,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Material,S&T,DEP-TATA-01,2025-11-27 01:00:00,2025-11-27 07:00:00,8,Available,Axle Counter Module
+RES-JH-0240,JH-DHN-010,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Sindri,Material,S&T,DEP-DHN-02,2025-07-29 17:00:00,2025-07-30 02:00:00,17,Available,Axle Counter Module
+RES-JH-0241,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Tool,TRD,DEP-TATA-01,2025-11-25 23:00:00,2025-11-26 07:00:00,1,Available,OHE Tool Set
+RES-JH-0242,JH-CKP-003,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Gamharia,Sini,Material,S&T,DEP-SINI-01,2026-03-08 22:00:00,2026-03-09 03:00:00,5,Available,Axle Counter Module
+RES-JH-0243,JH-DHN-003,Jharkhand,Dhanbad,East Central Railway,Giridih,Gomoh,Parasnath,Material,Engineering,DEP-GMO-01,2025-10-24 07:00:00,2025-10-24 17:00:00,10,Available,Sleeper
+RES-JH-0244,JH-DHN-010,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Sindri,Machine,Engineering,DEP-DHN-02,2025-06-29 00:00:00,2025-06-29 12:00:00,1,Available,Tamping Machine
+RES-JH-0245,JH-RNC-006,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Ranchi,Piska,Material,S&T,DEP-RNC-02,2026-02-10 17:00:00,2026-02-10 23:00:00,5,Available,Point Machine Spare
+RES-JH-0246,JH-ADA-004,Jharkhand,Adra,South Eastern Railway,Bokaro-Saraikela-Kharsawan,Bokaro Steel City,Chandil,Material,Engineering,DEP-BKSC-02,2025-10-13 11:00:00,2025-10-13 19:00:00,9,Available,60kg Rail
+RES-JH-0247,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Crew,Engineering,DEP-TATA-01,2026-01-14 12:00:00,2026-01-14 19:00:00,11,Available,Track Maintainer
+RES-JH-0248,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Material,TRD,DEP-RMT-01,2025-04-03 02:00:00,2025-04-03 10:00:00,2,Available,Contact Wire
+RES-JH-0249,JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Machine,Engineering,DEP-BKSC-01,2026-01-25 01:00:00,2026-01-25 08:00:00,1,Maintenance,Rail Grinder
+RES-JH-0250,JH-RNC-010,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Karra,Bano,Material,S&T,DEP-BANO-01,2025-06-15 10:00:00,2025-06-15 21:00:00,7,Unavailable,Axle Counter Module
+RES-JH-0251,JH-RNC-010,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Karra,Bano,Supervisor,Engineering,DEP-BANO-01,2025-11-26 01:00:00,2025-11-26 12:00:00,1,Available,P-Way Supervisor
+RES-JH-0252,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Crew,Engineering,DEP-BRKA-01,2025-07-31 17:00:00,2025-08-01 01:00:00,5,Available,Track Maintainer
+RES-JH-0253,JH-DHN-006,Jharkhand,Dhanbad,East Central Railway,Hazaribagh-Koderma,Hazaribagh Town,Koderma,Material,S&T,DEP-HZB-01,2025-08-10 00:00:00,2025-08-10 12:00:00,19,Unavailable,Axle Counter Module
+RES-JH-0254,JH-RNC-007,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Piska,Lohardaga,Material,S&T,DEP-LHD-01,2026-01-29 07:00:00,2026-01-29 12:00:00,16,Available,Axle Counter Module
+RES-JH-0255,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Material,TRD,DEP-BRWD-01,2026-02-07 06:00:00,2026-02-07 15:00:00,15,Reserved,Contact Wire
+RES-JH-0256,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Material,Engineering,DEP-CKP-01,2025-08-01 12:00:00,2025-08-01 22:00:00,4,Available,Sleeper
+RES-JH-0257,JH-CKP-004,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Rajkharsawan,Material,Engineering,DEP-SINI-01,2026-02-12 05:00:00,2026-02-12 10:00:00,16,Available,Sleeper
+RES-JH-0258,JH-DHN-002,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Gomoh,Supervisor,S&T,DEP-DHN-01,2025-09-05 01:00:00,2025-09-05 06:00:00,1,Available,S&T Supervisor
+RES-JH-0259,JH-DHN-007,Jharkhand,Dhanbad,East Central Railway,Ramgarh,Barkakana,Patratu,Tool,S&T,DEP-BRKA-01,2025-06-10 14:00:00,2025-06-10 18:00:00,1,Available,Testing Kit
+RES-JH-0260,JH-RNC-004,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Tatisilwai,Muri,Supervisor,TRD,DEP-MURI-01,2025-06-09 03:00:00,2025-06-09 07:00:00,1,Maintenance,TRD Supervisor
+RES-JH-0261,JH-CKP-007,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Sonua,Goilkera,Crew,S&T,DEP-CKP-02,2025-08-14 10:00:00,2025-08-14 14:00:00,9,Available,S&T Technician
+RES-JH-0262,JH-ADA-002,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bokaro Steel City,Chandrapura,Machine,Engineering,DEP-BKSC-01,2025-07-15 02:00:00,2025-07-15 06:00:00,1,Available,Rail Grinder
+RES-JH-0263,JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Crew,TRD,DEP-BKSC-01,2025-04-19 11:00:00,2025-04-19 19:00:00,5,Available,OHE Technician
+RES-JH-0264,JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Material,S&T,DEP-RMT-01,2025-07-17 23:00:00,2025-07-18 04:00:00,3,Reserved,Axle Counter Module
+RES-JH-0265,JH-ADA-003,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bhojudih,Chandrapura,Material,Engineering,DEP-BJE-01,2025-04-25 12:00:00,2025-04-25 17:00:00,4,Available,60kg Rail
+RES-JH-0266,JH-DHN-001,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Tetulmari,Material,TRD,DEP-DHN-01,2025-09-30 17:00:00,2025-09-30 22:00:00,10,Available,Contact Wire
+RES-JH-0267,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Crew,Engineering,DEP-BRWD-01,2025-11-06 00:00:00,2025-11-06 05:00:00,6,Available,Track Maintainer
+RES-JH-0268,JH-DHN-004,Jharkhand,Dhanbad,East Central Railway,Giridih-Koderma,Parasnath,Koderma,Tool,S&T,DEP-KQR-01,2025-05-22 19:00:00,2025-05-23 05:00:00,1,Available,Testing Kit
+RES-JH-0269,JH-ADA-002,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bokaro Steel City,Chandrapura,Supervisor,Engineering,DEP-BKSC-01,2025-08-05 19:00:00,2025-08-06 00:00:00,1,Available,P-Way Supervisor
+RES-JH-0270,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Material,TRD,DEP-CKP-01,2025-05-14 21:00:00,2025-05-15 01:00:00,5,Available,Contact Wire
+RES-JH-0271,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Machine,Engineering,DEP-TATA-01,2025-10-14 09:00:00,2025-10-14 14:00:00,1,Available,Tamping Machine
+RES-JH-0272,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Material,TRD,DEP-CKP-01,2025-09-10 05:00:00,2025-09-10 10:00:00,14,Available,Contact Wire
+RES-JH-0273,JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Machine,TRD,DEP-SINI-02,2025-12-10 04:00:00,2025-12-10 12:00:00,1,Available,Tower Wagon
+RES-JH-0274,JH-DHN-010,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Sindri,Tool,TRD,DEP-DHN-02,2025-11-02 21:00:00,2025-11-03 07:00:00,1,Reserved,OHE Tool Set
+RES-JH-0275,JH-CKP-004,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Rajkharsawan,Material,S&T,DEP-SINI-01,2025-11-14 15:00:00,2025-11-14 19:00:00,3,Available,Point Machine Spare
+RES-JH-0276,JH-CKP-007,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Sonua,Goilkera,Material,TRD,DEP-CKP-02,2025-04-01 03:00:00,2025-04-01 08:00:00,13,Reserved,Contact Wire
+RES-JH-0277,JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Crew,S&T,DEP-BKSC-01,2026-01-10 23:00:00,2026-01-11 09:00:00,6,Available,S&T Technician
+RES-JH-0278,JH-DHN-004,Jharkhand,Dhanbad,East Central Railway,Giridih-Koderma,Parasnath,Koderma,Material,Engineering,DEP-KQR-01,2025-10-04 22:00:00,2025-10-05 08:00:00,19,Available,Sleeper
+RES-JH-0279,JH-RNC-009,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Hatia,Karra,Supervisor,Engineering,DEP-HTE-01,2025-08-17 00:00:00,2025-08-17 05:00:00,1,Available,P-Way Supervisor
+RES-JH-0280,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Machine,Engineering,DEP-TATA-01,2025-06-28 02:00:00,2025-06-28 14:00:00,1,Reserved,Rail Grinder
+RES-JH-0281,JH-DHN-004,Jharkhand,Dhanbad,East Central Railway,Giridih-Koderma,Parasnath,Koderma,Material,S&T,DEP-KQR-01,2025-08-14 15:00:00,2025-08-14 22:00:00,9,Available,Axle Counter Module
+RES-JH-0282,JH-DHN-009,Jharkhand,Dhanbad,East Central Railway,Palamu-Garhwa,Daltonganj,Garhwa Road,Material,Engineering,DEP-DTO-01,2026-02-12 09:00:00,2026-02-12 14:00:00,13,Available,Sleeper
+RES-JH-0283,JH-DHN-006,Jharkhand,Dhanbad,East Central Railway,Hazaribagh-Koderma,Hazaribagh Town,Koderma,Material,TRD,DEP-HZB-01,2025-04-25 18:00:00,2025-04-26 01:00:00,8,Reserved,Contact Wire
+RES-JH-0284,JH-RNC-007,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Piska,Lohardaga,Material,S&T,DEP-LHD-01,2025-05-16 04:00:00,2025-05-16 10:00:00,11,Available,Point Machine Spare
+RES-JH-0285,JH-ADA-004,Jharkhand,Adra,South Eastern Railway,Bokaro-Saraikela-Kharsawan,Bokaro Steel City,Chandil,Supervisor,Engineering,DEP-BKSC-02,2025-04-18 05:00:00,2025-04-18 14:00:00,1,Maintenance,P-Way Supervisor
+RES-JH-0286,JH-CKP-004,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Rajkharsawan,Crew,Engineering,DEP-SINI-01,2025-10-22 16:00:00,2025-10-23 02:00:00,18,Unavailable,Track Maintainer
+RES-JH-0287,JH-CKP-003,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Gamharia,Sini,Material,S&T,DEP-SINI-01,2026-01-16 16:00:00,2026-01-17 04:00:00,20,Available,Point Machine Spare
+RES-JH-0288,JH-RNC-005,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Muri,Silli,Supervisor,S&T,DEP-MURI-01,2025-04-28 10:00:00,2025-04-28 17:00:00,1,Available,S&T Supervisor
+RES-JH-0289,JH-RNC-009,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Hatia,Karra,Machine,TRD,DEP-HTE-01,2025-08-04 20:00:00,2025-08-05 06:00:00,1,Available,Tower Wagon
+RES-JH-0290,JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Crew,Engineering,DEP-BRWD-01,2026-02-06 11:00:00,2026-02-06 19:00:00,11,Available,Track Maintainer
+RES-JH-0291,JH-DHN-007,Jharkhand,Dhanbad,East Central Railway,Ramgarh,Barkakana,Patratu,Supervisor,Engineering,DEP-BRKA-01,2026-02-15 14:00:00,2026-02-16 00:00:00,1,Available,P-Way Supervisor
+RES-JH-0292,JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Material,S&T,DEP-BRKA-01,2026-02-06 23:00:00,2026-02-07 08:00:00,4,Maintenance,Axle Counter Module
+RES-JH-0293,JH-DHN-007,Jharkhand,Dhanbad,East Central Railway,Ramgarh,Barkakana,Patratu,Machine,Engineering,DEP-BRKA-01,2025-05-17 00:00:00,2025-05-17 04:00:00,1,Available,Rail Grinder
+RES-JH-0294,JH-CKP-003,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Gamharia,Sini,Material,S&T,DEP-SINI-01,2025-05-01 13:00:00,2025-05-02 00:00:00,19,Available,Point Machine Spare
+RES-JH-0295,JH-RNC-006,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Ranchi,Piska,Machine,Engineering,DEP-RNC-02,2025-08-25 19:00:00,2025-08-26 01:00:00,1,Available,Rail Grinder
+RES-JH-0296,JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Material,TRD,DEP-SINI-02,2025-06-01 11:00:00,2025-06-01 23:00:00,17,Available,Contact Wire
+RES-JH-0297,JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Supervisor,TRD,DEP-CKP-01,2025-12-25 13:00:00,2025-12-26 01:00:00,1,Available,TRD Supervisor
+RES-JH-0298,JH-RNC-002,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Namkom,Tool,S&T,DEP-RNC-01,2025-10-08 04:00:00,2025-10-08 10:00:00,1,Maintenance,Testing Kit
+RES-JH-0299,JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Crew,Engineering,DEP-TATA-01,2025-06-17 17:00:00,2025-06-17 21:00:00,15,Available,Track Maintainer
+RES-JH-0300,JH-DHN-010,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Sindri,Material,S&T,DEP-DHN-02,2026-01-18 19:00:00,2026-01-19 02:00:00,6,Available,Axle Counter Module

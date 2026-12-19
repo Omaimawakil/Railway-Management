@@ -1,0 +1,21 @@
+section_id,section_name,zone,line_type,length_km,traffic_density,asset_age_index,depot_id
+SEC-001,Section-01,South Eastern,Quadruple Line,35.3,54,11,DEP-01
+SEC-002,Section-02,East Central,Double Line,30.6,74,13,DEP-01
+SEC-003,Section-03,Eastern,Double Line,36.1,86,5,DEP-01
+SEC-004,Section-04,Eastern,Triple Line,39.1,85,17,DEP-01
+SEC-005,Section-05,East Central,Double Line,20.8,88,12,DEP-02
+SEC-006,Section-06,South Eastern,Quadruple Line,23.3,80,11,DEP-02
+SEC-007,Section-07,East Central,Quadruple Line,55.4,48,16,DEP-02
+SEC-008,Section-08,Eastern,Double Line,36.2,79,6,DEP-02
+SEC-009,Section-09,East Central,Quadruple Line,56.1,93,16,DEP-03
+SEC-010,Section-10,South Eastern,Double Line,51.7,58,17,DEP-03
+SEC-011,Section-11,Eastern,Triple Line,18.4,71,8,DEP-03
+SEC-012,Section-12,Eastern,Double Line,50.1,88,18,DEP-03
+SEC-013,Section-13,Eastern,Double Line,42.1,56,17,DEP-04
+SEC-014,Section-14,East Central,Triple Line,18.2,50,5,DEP-04
+SEC-015,Section-15,South Eastern,Quadruple Line,34.7,62,17,DEP-04
+SEC-016,Section-16,Eastern,Triple Line,41.5,58,15,DEP-04
+SEC-017,Section-17,Eastern,Quadruple Line,31.6,70,10,DEP-05
+SEC-018,Section-18,East Central,Double Line,61.6,50,11,DEP-05
+SEC-019,Section-19,South Eastern,Triple Line,37.9,70,11,DEP-05
+SEC-020,Section-20,Eastern,Double Line,57.6,77,14,DEP-05

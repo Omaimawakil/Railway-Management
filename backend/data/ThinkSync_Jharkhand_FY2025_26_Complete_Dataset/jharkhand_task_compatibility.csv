@@ -1,0 +1,7 @@
+rule_id,state,department_a,task_category_a,department_b,task_category_b,compatible,dependency_rule,notes
+JH-RULE-01,Jharkhand,Engineering,Track Geometry,S&T,Signal Inspection,Yes,Parallel if work zones do not conflict,Candidate for shared traffic block
+JH-RULE-02,Jharkhand,Engineering,Turnout Defect,S&T,Point Machine,Conditional,Engineering first; S&T testing second,Sequential dependency
+JH-RULE-03,Jharkhand,Engineering,Rail Crack,TRD,OHE Inspection,Conditional,Electrical and work-zone safety check required,Can share corridor only if permitted
+JH-RULE-04,Jharkhand,S&T,Track Circuit,TRD,OHE Inspection,Conditional,Isolation rules apply,Safety-rule validation required
+JH-RULE-05,Jharkhand,Engineering,Ballast Deficiency,Engineering,Track Geometry,Yes,Ballast before final geometry check,Good bundling candidate
+JH-RULE-06,Jharkhand,TRD,OHE,TRD,Cantilever,Yes,Same power block preferred,Strong bundling candidate

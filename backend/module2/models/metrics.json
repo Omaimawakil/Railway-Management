@@ -1,0 +1,148 @@
+{
+  "risk": {
+    "rows_train": 8000,
+    "rows_test": 2000,
+    "class_counts_all": {
+      "Low": 48,
+      "Medium": 1572,
+      "High": 4037,
+      "Critical": 4343
+    },
+    "score_MAE": 5.54,
+    "score_R2": 0.807,
+    "severity_accuracy": 0.759,
+    "severity_macro_F1": 0.587,
+    "severity_weighted_F1": 0.758,
+    "per_class": {
+      "Low": {
+        "precision": 0.25,
+        "recall": 0.1,
+        "f1-score": 0.143,
+        "support": 10
+      },
+      "Medium": {
+        "precision": 0.669,
+        "recall": 0.611,
+        "f1-score": 0.639,
+        "support": 314
+      },
+      "High": {
+        "precision": 0.7,
+        "recall": 0.739,
+        "f1-score": 0.719,
+        "support": 807
+      },
+      "Critical": {
+        "precision": 0.852,
+        "recall": 0.84,
+        "f1-score": 0.846,
+        "support": 869
+      }
+    },
+    "confusion_matrix_rows_true_cols_pred": {
+      "labels": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ],
+      "matrix": [
+        [
+          1,
+          9,
+          0,
+          0
+        ],
+        [
+          3,
+          192,
+          118,
+          1
+        ],
+        [
+          0,
+          85,
+          596,
+          126
+        ],
+        [
+          0,
+          1,
+          138,
+          730
+        ]
+      ]
+    },
+    "note": "Validated on the simulated Jharkhand prototype dataset only. 'Low' has very few examples."
+  },
+  "duration": {
+    "rows_train": 8000,
+    "rows_test": 2000,
+    "MAE_min": 13.7,
+    "RMSE_min": 17.32,
+    "baseline_rule_planner_MAE_min": 16.94,
+    "baseline_overall_mean_MAE_min": 24.68,
+    "residual_percentiles_min": {
+      "5": -28.6,
+      "25": -12.7,
+      "50": -1.0,
+      "75": 10.7,
+      "95": 28.5
+    },
+    "range_10_90_coverage": 0.78,
+    "range_padding_min": 2.18,
+    "mean_range_width_min": 43.0,
+    "note": "Validated on the simulated Jharkhand prototype dataset only."
+  },
+  "overrun": {
+    "rows_train": 4800,
+    "rows_test": 1200,
+    "overrun_rate_all_blocks": 0.587,
+    "ROC_AUC": 0.724,
+    "overrun_class_recall": 0.759,
+    "F1": 0.725,
+    "brier_score": 0.2087,
+    "brier_always_predict_base_rate": 0.2423,
+    "confusion_matrix_rows_true_cols_pred": [
+      [
+        260,
+        235
+      ],
+      [
+        170,
+        535
+      ]
+    ],
+    "calibration_by_label": {
+      "Low": {
+        "blocks": 292,
+        "avg_predicted": 0.264,
+        "actual_overrun_rate": 0.325
+      },
+      "Medium": {
+        "blocks": 411,
+        "avg_predicted": 0.532,
+        "actual_overrun_rate": 0.552
+      },
+      "High": {
+        "blocks": 497,
+        "avg_predicted": 0.821,
+        "actual_overrun_rate": 0.771
+      }
+    },
+    "note": "Validated on the simulated Jharkhand prototype dataset only."
+  },
+  "goods_forecast": {
+    "train_rows": 343200,
+    "test_rows": 112320,
+    "test_period": "2026-01-01 onwards",
+    "hourly_MAE_model": 0.04366,
+    "hourly_MAE_hour_average_baseline": 0.04227,
+    "poisson_deviance_model": 0.1527,
+    "poisson_deviance_baseline": 0.1542,
+    "window6h_MAE_model": 0.2252,
+    "window6h_RMSE_model": 0.3676,
+    "window6h_MAE_hour_average_baseline": 0.2205,
+    "note": "In this simulated data goods traffic depends almost only on the hour of day (night peak); day of week, month and section add no measurable signal, so the model roughly ties the hour-average baseline. Validated on the simulated Jharkhand dataset only."
+  }
+}

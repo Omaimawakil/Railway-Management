@@ -1,0 +1,33 @@
+section_id,state,division,zone,district_corridor,origin_station,destination_station,line_type,length_km,traffic_density,asset_age_index,depot_id
+JH-RNC-001,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Hatia,Double Line,7.0,72,8,DEP-RNC-01
+JH-RNC-002,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Ranchi,Namkom,Double Line,5.0,76,9,DEP-RNC-01
+JH-RNC-003,Jharkhand,Ranchi,South Eastern Railway,Ranchi,Namkom,Tatisilwai,Double Line,10.0,74,10,DEP-RNC-01
+JH-RNC-004,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Tatisilwai,Muri,Double Line,46.0,82,12,DEP-MURI-01
+JH-RNC-005,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Ramgarh,Muri,Silli,Double Line,15.0,70,11,DEP-MURI-01
+JH-RNC-006,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Ranchi,Piska,Double Line,10.0,58,7,DEP-RNC-02
+JH-RNC-007,Jharkhand,Ranchi,South Eastern Railway,Ranchi-Lohardaga,Piska,Lohardaga,Single Line,57.0,52,9,DEP-LHD-01
+JH-RNC-008,Jharkhand,Ranchi,South Eastern Railway,Ramgarh,Ramgarh Town,Gola Road,Single Line,32.0,57,10,DEP-RMT-01
+JH-RNC-009,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Hatia,Karra,Single Line,35.0,55,8,DEP-HTE-01
+JH-RNC-010,Jharkhand,Ranchi,South Eastern Railway,Khunti-Simdega,Karra,Bano,Single Line,75.0,54,10,DEP-BANO-01
+JH-DHN-001,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Tetulmari,Quadruple Line,11.0,96,14,DEP-DHN-01
+JH-DHN-002,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Gomoh,Quadruple Line,47.0,98,15,DEP-DHN-01
+JH-DHN-003,Jharkhand,Dhanbad,East Central Railway,Giridih,Gomoh,Parasnath,Quadruple Line,28.0,94,14,DEP-GMO-01
+JH-DHN-004,Jharkhand,Dhanbad,East Central Railway,Giridih-Koderma,Parasnath,Koderma,Quadruple Line,76.0,92,13,DEP-KQR-01
+JH-DHN-005,Jharkhand,Dhanbad,East Central Railway,Ramgarh-Hazaribagh,Barkakana,Hazaribagh Town,Single Line,57.0,63,6,DEP-BRKA-01
+JH-DHN-006,Jharkhand,Dhanbad,East Central Railway,Hazaribagh-Koderma,Hazaribagh Town,Koderma,Single Line,80.0,61,6,DEP-HZB-01
+JH-DHN-007,Jharkhand,Dhanbad,East Central Railway,Ramgarh,Barkakana,Patratu,Double Line,15.0,72,12,DEP-BRKA-01
+JH-DHN-008,Jharkhand,Dhanbad,East Central Railway,Latehar-Palamu,Barwadih,Daltonganj,Double Line,60.0,65,13,DEP-BRWD-01
+JH-DHN-009,Jharkhand,Dhanbad,East Central Railway,Palamu-Garhwa,Daltonganj,Garhwa Road,Double Line,37.0,67,13,DEP-DTO-01
+JH-DHN-010,Jharkhand,Dhanbad,East Central Railway,Dhanbad,Dhanbad,Sindri,Double Line,28.0,78,15,DEP-DHN-02
+JH-CKP-001,Jharkhand,Chakradharpur,South Eastern Railway,East Singhbhum,Tatanagar,Adityapur,Quadruple Line,5.0,97,14,DEP-TATA-01
+JH-CKP-002,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Adityapur,Gamharia,Quadruple Line,10.0,93,13,DEP-TATA-01
+JH-CKP-003,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Gamharia,Sini,Quadruple Line,18.0,91,14,DEP-SINI-01
+JH-CKP-004,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Rajkharsawan,Double Line,23.0,87,13,DEP-SINI-01
+JH-CKP-005,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Rajkharsawan,Chakradharpur,Double Line,21.0,86,14,DEP-CKP-01
+JH-CKP-006,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Chakradharpur,Sonua,Double Line,23.0,82,12,DEP-CKP-01
+JH-CKP-007,Jharkhand,Chakradharpur,South Eastern Railway,West Singhbhum,Sonua,Goilkera,Double Line,29.0,79,12,DEP-CKP-02
+JH-CKP-008,Jharkhand,Chakradharpur,South Eastern Railway,Saraikela-Kharsawan,Sini,Chandil,Double Line,35.0,84,12,DEP-SINI-02
+JH-ADA-001,Jharkhand,Adra,South Eastern Railway,Bokaro,Bokaro Steel City,Tupkadih,Double Line,10.0,88,12,DEP-BKSC-01
+JH-ADA-002,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bokaro Steel City,Chandrapura,Double Line,38.0,86,13,DEP-BKSC-01
+JH-ADA-003,Jharkhand,Adra,South Eastern Railway,Bokaro-Dhanbad,Bhojudih,Chandrapura,Double Line,30.0,85,14,DEP-BJE-01
+JH-ADA-004,Jharkhand,Adra,South Eastern Railway,Bokaro-Saraikela-Kharsawan,Bokaro Steel City,Chandil,Double Line,84.0,83,12,DEP-BKSC-02
