@@ -171,6 +171,24 @@ describe("plan detail", () => {
     expect(screen.queryByText("Reason for plan A")).not.toBeInTheDocument();
   });
 
+  it("shows side-by-side comparison cards, recommendation reasons, and comparison chart", async () => {
+    fakeBackend("viewer", { "GET /plans/PLAN-2026-001": PLAN });
+    const user = userEvent.setup();
+    renderAt("/plans/PLAN-2026-001");
+
+    const comparison = await screen.findByLabelText("Plan comparison");
+    expect(within(comparison).getByText("Plan A")).toBeInTheDocument();
+    expect(within(comparison).getByText("Plan B")).toBeInTheDocument();
+    expect(within(comparison).getByText("Plan C")).toBeInTheDocument();
+    expect(within(comparison).getByText("Recommended")).toBeInTheDocument();
+
+    expect(screen.getByRole("heading", { name: "Why Plan A is recommended" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Plan comparison by Maintenance value" })).toBeInTheDocument();
+
+    await user.selectOptions(screen.getByLabelText("Comparison metric"), "confidence_pct");
+    expect(screen.getByRole("img", { name: "Plan comparison by Confidence (%)" })).toBeInTheDocument();
+  });
+
   it("does not offer replanning to Viewers", async () => {
     fakeBackend("viewer", { "GET /plans/PLAN-2026-001": PLAN });
     renderAt("/plans/PLAN-2026-001");
