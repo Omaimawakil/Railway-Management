@@ -53,9 +53,12 @@ describe("block calendar", () => {
     expect(screen.getAllByRole("button", { name: /Overlapping block/ })).toHaveLength(1);
   });
 
-  it("jumps to the latest recorded week", async () => {
+  it("opens the latest recorded week when today is empty and can return to today", async () => {
     setup([{ ...blocks[0], block_start: "2000-01-03T12:00:00Z" }]);
     const user = userEvent.setup();
+    expect(await screen.findByText(/Showing the latest recorded week/)).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /SEC-1.*Engineering/ })).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Today" }));
     await user.click(await screen.findByRole("button", { name: "Jump to latest data" }));
     expect(screen.getByRole("button", { name: /SEC-1.*Engineering/ })).toBeInTheDocument();
   });

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { StatusBadge } from "../components/Badges";
 import { useApi } from "../hooks/useApi";
 
@@ -80,11 +80,23 @@ export default function BlockCalendar() {
   const [department, setDepartment] = useState("");
   const [status, setStatus] = useState("");
   const [selected, setSelected] = useState(null);
+  const [showingLatest, setShowingLatest] = useState(false);
+  const initialized = useRef(false);
   const onPage = useCallback((skip, data) => {
     setPages((previous) => ({ ...previous, [skip]: data }));
     if (data.length < BATCH) setComplete(true);
   }, []);
   const blocks = useMemo(() => Object.values(pages).flat(), [pages]);
+  useEffect(() => {
+    if (!complete || initialized.current) return;
+    initialized.current = true;
+    const currentWeek = weekStart(today());
+    const times = blocks.map((b) => wallTime(b.block_start)).filter(Number.isFinite);
+    if (!times.length || times.some((t) => t >= currentWeek && t < currentWeek + 7 * DAY)) return;
+    const latestTime = times.reduce((max, t) => Math.max(max, t), -Infinity);
+    setWeek(weekStart(Math.floor(latestTime / DAY) * DAY));
+    setShowingLatest(true);
+  }, [complete, blocks]);
   const sections = [...new Set(blocks.map((b) => b.section_id).filter(Boolean))].sort();
   const departments = [...new Set(blocks.flatMap((b) => b.departments || []))].sort();
   const statuses = [...new Set(blocks.map((b) => b.block_outcome).filter(Boolean))].sort();
@@ -98,13 +110,14 @@ export default function BlockCalendar() {
   const completed = inWeek.filter((b) => b.block_outcome?.startsWith("Completed")).length;
   const hasOutcomes = inWeek.some((b) => b.block_outcome);
   const hasOverrun = inWeek.some((b) => typeof b.overrun_flag === "boolean");
-  const moveWeek = (next) => { setWeek(next); setSelected(null); };
+  const moveWeek = (next) => { setWeek(next); setSelected(null); setShowingLatest(false); };
 
   return (
     <>
       <h1>Block calendar</h1>
       <p className="lede">Read-only weekly view of recorded blocks.</p>
       <BlockPage skip={0} onPage={onPage} />
+      {showingLatest && <p className="message message-info" role="status">No blocks were recorded this week. Showing the latest recorded week.</p>}
       <section className="panel panel-wide">
         <div className="calendar-toolbar">
           <button className="btn btn-quiet" onClick={() => moveWeek(week - 7 * DAY)}>Previous week</button>
