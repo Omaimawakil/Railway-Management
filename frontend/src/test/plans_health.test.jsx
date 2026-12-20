@@ -106,6 +106,7 @@ describe("section health", () => {
     expect(within(cards).getByText("20")).toBeInTheDocument();
     expect(screen.getByText("78.4")).toBeInTheDocument();
     expect(screen.getByText("risk_index explanation from the backend")).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Sections by health status" })).toBeInTheDocument();
   });
 
   it("sends the filters and hides the department filter for department users", async () => {

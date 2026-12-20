@@ -3,6 +3,7 @@ import { api } from "../api/client";
 import { useAuth } from "../auth/AuthContext";
 import { DEPARTMENT_ROLE, canUpdateTasks } from "../auth/roles";
 import { SeverityBadge } from "../components/Badges";
+import { DonutChart } from "../components/Charts";
 import Pager from "../components/Pager";
 import SectionSelect from "../components/SectionSelect";
 import { useApi } from "../hooks/useApi";
@@ -87,6 +88,51 @@ export default function Tasks() {
       {notice && <p className="message message-info" role="status">{notice}</p>}
       {actionError && <p className="message message-error" role="alert">{actionError}</p>}
       {error && <p className="message message-error" role="alert">{error}</p>}
+
+      {data && items.length > 0 && (
+        <div className="dash-grid-2" style={{ marginBottom: "1rem" }}>
+          <div className="kpi-grid" aria-label="Urgent task summary" style={{ marginBottom: 0 }}>
+            <div className="kpi-card">
+              <div className="kpi-body">
+                <div className="kpi-label">Total urgent</div>
+                <div className="kpi-value">{data.total}</div>
+              </div>
+            </div>
+            <div className="kpi-card">
+              <div className="kpi-body">
+                <div className="kpi-label">Overdue (this page)</div>
+                <div className="kpi-value">{items.filter((t) => t.is_overdue).length}</div>
+              </div>
+            </div>
+            <div className="kpi-card">
+              <div className="kpi-body">
+                <div className="kpi-label">Critical (this page)</div>
+                <div className="kpi-value">{items.filter((t) => t.severity === "Critical").length}</div>
+              </div>
+            </div>
+            <div className="kpi-card">
+              <div className="kpi-body">
+                <div className="kpi-label">Ready to start (this page)</div>
+                <div className="kpi-value">{items.filter((t) => t.ready_to_start).length}</div>
+              </div>
+            </div>
+          </div>
+
+          <section className="panel panel-wide" style={{ marginBottom: 0 }} aria-label="Tasks by department">
+            <h2 style={{ marginBottom: "0.5rem" }}>By department (this page)</h2>
+            <DonutChart
+              title="Urgent tasks by department"
+              centerValue={items.length}
+              centerLabel="On page"
+              segments={[
+                { label: "Engineering", value: items.filter((t) => t.department === "Engineering").length, color: "var(--green)" },
+                { label: "S&T", value: items.filter((t) => t.department === "S&T").length, color: "var(--steel)" },
+                { label: "TRD", value: items.filter((t) => t.department === "TRD").length, color: "var(--signal)" },
+              ]}
+            />
+          </section>
+        </div>
+      )}
 
       <section className="panel panel-wide">
         {!data && loading && <p role="status">Loading tasks…</p>}

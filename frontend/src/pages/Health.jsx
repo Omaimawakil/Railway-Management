@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useAuth } from "../auth/AuthContext";
 import { DEPARTMENT_ROLE } from "../auth/roles";
 import { HealthBadge } from "../components/Badges";
+import { DonutChart } from "../components/Charts";
 import { useApi } from "../hooks/useApi";
 import { formatPct, formatScore, sectionLabel } from "../utils/format";
 
@@ -31,14 +32,31 @@ export default function Health() {
       </p>
 
       {data && (
-        <div className="cards" aria-label="Sections by status">
-          {STATUSES.map((s) => (
-            <div className="card" key={s}>
-              <HealthBadge value={s} />
-              <p className="card-number">{data.summary[s] ?? 0}</p>
-              <p className="muted small">sections</p>
-            </div>
-          ))}
+        <div className="dash-grid-2" style={{ marginBottom: "1rem" }}>
+          <div className="cards" aria-label="Sections by status" style={{ marginBottom: 0 }}>
+            {STATUSES.map((s) => (
+              <div className="card" key={s}>
+                <HealthBadge value={s} />
+                <p className="card-number">{data.summary[s] ?? 0}</p>
+                <p className="muted small">sections</p>
+              </div>
+            ))}
+          </div>
+
+          <section className="panel panel-wide" style={{ marginBottom: 0 }} aria-label="Health distribution">
+            <h2 style={{ marginBottom: "0.5rem" }}>Status breakdown</h2>
+            <DonutChart
+              title="Sections by health status"
+              centerValue={STATUSES.reduce((sum, s) => sum + (data.summary[s] ?? 0), 0)}
+              centerLabel="Sections"
+              segments={[
+                { label: "Critical", value: data.summary.Critical ?? 0, color: "var(--red)" },
+                { label: "At Risk", value: data.summary["At Risk"] ?? 0, color: "var(--signal)" },
+                { label: "Watch", value: data.summary.Watch ?? 0, color: "var(--steel)" },
+                { label: "Healthy", value: data.summary.Healthy ?? 0, color: "var(--green)" },
+              ]}
+            />
+          </section>
         </div>
       )}
 

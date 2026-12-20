@@ -22,7 +22,7 @@ export default function Alerts() {
   const mayRefresh = canPlan(user);
   const mayAcknowledge = canAcknowledge(user);
 
-  const [filters, setFilters] = useState({ status: "", alert_type: "", section_id: "" });
+  const [filters, setFilters] = useState({ status: "", alert_type: "", section_id: "", severity: "" });
   const [skip, setSkip] = useState(0);
   const [busy, setBusy] = useState("");
   const [notice, setNotice] = useState("");
@@ -111,6 +111,34 @@ export default function Alerts() {
       {error && <p className="message message-error" role="alert">{error}</p>}
 
       <section className="panel panel-wide">
+        {data && (items.length > 0 || filters.severity) && (
+          <div className="tabs" role="group" aria-label="Filter by severity">
+            <button
+              type="button"
+              className={!filters.severity ? "tab tab-active" : "tab"}
+              aria-pressed={!filters.severity}
+              onClick={() => setFilter("severity", "")}
+            >
+              All ({items.length})
+            </button>
+            {["Critical", "High", "Medium", "Low"].map((sev) => {
+              const count = items.filter((a) => (a.severity || "").toLowerCase() === sev.toLowerCase()).length;
+              if (count === 0 && filters.severity !== sev) return null;
+              const active = filters.severity === sev;
+              return (
+                <button
+                  key={sev}
+                  type="button"
+                  className={active ? "tab tab-active" : "tab"}
+                  aria-pressed={active}
+                  onClick={() => setFilter("severity", active ? "" : sev)}
+                >
+                  {sev} ({count})
+                </button>
+              );
+            })}
+          </div>
+        )}
         {!data && loading && <p role="status">Loading alerts…</p>}
         {data && items.length === 0 && <p>No alerts match these filters.</p>}
         {items.length > 0 && (

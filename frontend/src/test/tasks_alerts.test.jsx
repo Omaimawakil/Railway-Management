@@ -164,6 +164,14 @@ describe("urgent tasks", () => {
     renderAt("/tasks");
     expect(await screen.findByText("No urgent tasks match these filters.")).toBeInTheDocument();
   });
+
+  it("shows KPI summary cards and department donut above the table", async () => {
+    fakeBackend("viewer", { "GET /tasks/urgent": TASKS });
+    renderAt("/tasks");
+    await screen.findByText("T-1");
+    expect(screen.getByLabelText("Urgent task summary")).toHaveTextContent("Total urgent");
+    expect(screen.getByRole("img", { name: "Urgent tasks by department" })).toBeInTheDocument();
+  });
 });
 
 describe("alerts", () => {
@@ -237,5 +245,17 @@ describe("alerts", () => {
     fakeBackend("planner", { "GET /alerts": { __status: 500, body: { error: { code: "INTERNAL_ERROR", message: "A database error occurred" } } } });
     renderAt("/alerts");
     expect(await screen.findByRole("alert")).toHaveTextContent("A database error occurred");
+  });
+
+  it("filters by clicking a severity chip", async () => {
+    const calls = fakeBackend("viewer", { "GET /alerts": ALERTS });
+    const user = userEvent.setup();
+    renderAt("/alerts");
+    await screen.findByText("T-1 is 50 hours overdue");
+    await user.click(screen.getByRole("button", { name: "Critical (1)" }));
+    await waitFor(() => {
+      const last = calls.filter((c) => c.key === "GET /alerts").at(-1);
+      expect(last.search.get("severity")).toBe("Critical");
+    });
   });
 });
