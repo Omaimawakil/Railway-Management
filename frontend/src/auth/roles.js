@@ -25,11 +25,12 @@ export function canAcknowledge(user) {
 export const NAV_ITEMS = [
   { path: "/", label: "Dashboard", icon: "dashboard", end: true },
   { path: "/health", label: "Section health", icon: "health" },
+  { path: "/blocks", label: "Block calendar", icon: "calendar" },
   { path: "/tasks", label: "Urgent tasks", icon: "tasks" },
   { path: "/traffic", label: "Train traffic", icon: "traffic" },
   { path: "/resources", label: "Resources", icon: "resources" },
-  { path: "/plans", label: "Saved plans", icon: "plans" },
   { path: "/optimize", label: "Plan a block", icon: "optimize", allow: ["Planner", "Admin"] },
+  { path: "/plans", label: "Saved plans", icon: "plans" },
   { path: "/alerts", label: "Alerts", icon: "alerts" },
 ];
 

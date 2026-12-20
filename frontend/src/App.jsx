@@ -2,6 +2,7 @@ import { Route, Routes } from "react-router-dom";
 import Layout from "./components/Layout";
 import { RequireLogin, RequirePlanner } from "./components/RouteGuards";
 import Alerts from "./pages/Alerts";
+import BlockCalendar from "./pages/BlockCalendar";
 import Dashboard from "./pages/Dashboard";
 import Health from "./pages/Health";
 import Login from "./pages/Login";
@@ -23,6 +24,7 @@ export default function App() {
           <Route path="tasks" element={<Tasks />} />
           <Route path="alerts" element={<Alerts />} />
           <Route path="health" element={<Health />} />
+          <Route path="blocks" element={<BlockCalendar />} />
           <Route path="resources" element={<Resources />} />
           <Route path="traffic" element={<Traffic />} />
           <Route path="plans" element={<Plans />} />
