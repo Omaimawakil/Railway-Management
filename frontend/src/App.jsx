@@ -11,6 +11,7 @@ import PlanDetail from "./pages/PlanDetail";
 import Plans from "./pages/Plans";
 import Resources from "./pages/Resources";
 import Tasks from "./pages/Tasks";
+import Traffic from "./pages/Traffic";
 
 export default function App() {
   return (
@@ -23,6 +24,7 @@ export default function App() {
           <Route path="alerts" element={<Alerts />} />
           <Route path="health" element={<Health />} />
           <Route path="resources" element={<Resources />} />
+          <Route path="traffic" element={<Traffic />} />
           <Route path="plans" element={<Plans />} />
           <Route path="plans/:planId" element={<PlanDetail />} />
           <Route element={<RequirePlanner />}>

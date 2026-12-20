@@ -26,6 +26,7 @@ export const NAV_ITEMS = [
   { path: "/", label: "Dashboard", icon: "dashboard", end: true },
   { path: "/health", label: "Section health", icon: "health" },
   { path: "/tasks", label: "Urgent tasks", icon: "tasks" },
+  { path: "/traffic", label: "Train traffic", icon: "traffic" },
   { path: "/resources", label: "Resources", icon: "resources" },
   { path: "/plans", label: "Saved plans", icon: "plans" },
   { path: "/optimize", label: "Plan a block", icon: "optimize", allow: ["Planner", "Admin"] },
