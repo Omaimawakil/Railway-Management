@@ -9,6 +9,7 @@ import NotFound from "./pages/NotFound";
 import Optimize from "./pages/Optimize";
 import PlanDetail from "./pages/PlanDetail";
 import Plans from "./pages/Plans";
+import Resources from "./pages/Resources";
 import Tasks from "./pages/Tasks";
 
 export default function App() {
@@ -21,6 +22,7 @@ export default function App() {
           <Route path="tasks" element={<Tasks />} />
           <Route path="alerts" element={<Alerts />} />
           <Route path="health" element={<Health />} />
+          <Route path="resources" element={<Resources />} />
           <Route path="plans" element={<Plans />} />
           <Route path="plans/:planId" element={<PlanDetail />} />
           <Route element={<RequirePlanner />}>
