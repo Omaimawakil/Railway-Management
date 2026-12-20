@@ -117,7 +117,7 @@ export default function BlockCalendar() {
             <div className="field" key={label}>
               <label htmlFor={`block-${label}`}>{label}</label>
               <select id={`block-${label}`} value={value} onChange={(e) => { setter(e.target.value); setSelected(null); }}>
-                <option value="">All {label.toLowerCase()}s</option>
+                <option value="">All {label === "Status" ? "statuses" : `${label.toLowerCase()}s`}</option>
                 {options.map((v) => <option key={v} value={v}>{v}</option>)}
               </select>
             </div>
@@ -131,10 +131,11 @@ export default function BlockCalendar() {
           {hasOutcomes && <div className="kpi-card"><div className="kpi-body"><div className="kpi-label">Completed</div><div className="kpi-value">{completed}</div></div></div>}
           {hasOverrun && <div className="kpi-card"><div className="kpi-body"><div className="kpi-label">Overruns</div><div className="kpi-value">{inWeek.filter((b) => b.overrun_flag).length}</div></div></div>}
         </section>
-        {inWeek.length === 0 ? <section className="panel panel-wide">
-          <p>No blocks in this week for these filters.</p>
+        {inWeek.length === 0 && <section className="panel panel-wide">
+          <p>No blocks in this week for these filters. The calendar shows recorded blocks.</p>
           {latest > 0 && <button className="btn btn-quiet" onClick={() => moveWeek(weekStart(Math.floor(latest / DAY) * DAY))}>Jump to latest data</button>}
-        </section> : <div className={`calendar-layout${selected ? " calendar-with-details" : ""}`}>
+        </section>}
+        <div className={`calendar-layout${selected ? " calendar-with-details" : ""}`}>
           <div className="panel panel-wide calendar-scroll">
             <table className="calendar-grid">
               <caption>Weekly block grid</caption>
@@ -168,7 +169,7 @@ export default function BlockCalendar() {
               {typeof selected.resource_readiness_pct === "number" && <div><dt>Resource readiness</dt><dd>{selected.resource_readiness_pct}%</dd></div>}
             </dl>
           </aside>}
-        </div>}
+        </div>
       </>}
     </>
   );
