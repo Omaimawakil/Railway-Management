@@ -33,6 +33,7 @@ export const NAV_ITEMS = [
   { path: "/plans", label: "Saved plans", icon: "plans" },
   { path: "/reports", label: "Reports", icon: "reports" },
   { path: "/alerts", label: "Alerts", icon: "alerts" },
+  { path: "/settings", label: "Settings", icon: "settings" },
 ];
 
 export function navFor(user) {
