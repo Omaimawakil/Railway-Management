@@ -23,12 +23,12 @@ export function canAcknowledge(user) {
 
 // Every screen in the app. `allow` is the list of roles that can open it (omit for everyone).
 export const NAV_ITEMS = [
-  { path: "/", label: "Home", end: true },
-  { path: "/tasks", label: "Urgent tasks" },
-  { path: "/alerts", label: "Alerts" },
-  { path: "/health", label: "Section health" },
-  { path: "/plans", label: "Saved plans" },
-  { path: "/optimize", label: "Plan a block", allow: ["Planner", "Admin"] },
+  { path: "/", label: "Dashboard", icon: "dashboard", end: true },
+  { path: "/health", label: "Section health", icon: "health" },
+  { path: "/tasks", label: "Urgent tasks", icon: "tasks" },
+  { path: "/plans", label: "Saved plans", icon: "plans" },
+  { path: "/optimize", label: "Plan a block", icon: "optimize", allow: ["Planner", "Admin"] },
+  { path: "/alerts", label: "Alerts", icon: "alerts" },
 ];
 
 export function navFor(user) {

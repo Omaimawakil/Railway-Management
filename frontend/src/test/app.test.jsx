@@ -34,6 +34,11 @@ function fakeBackend({ who = "planner", loginOk = true, meStatus = 200 } = {}) {
         : json({ error: { code: "UNAUTHORIZED", message: "Not authenticated" } }, meStatus);
     }
     if (key === "GET /health") return json({ status: "ok" });
+    if (key === "GET /dashboard") return json({ scope: "network", tasks: { total_open: 0, by_severity: {}, overdue_count: 0 }, resources: { total: 0, by_status: {}, readiness_pct: 100 }, traffic: { total_movements: 0 }, blocks: { total_blocks: 0, overrun_count: 0 }, top_risk: [] });
+    if (key === "GET /health-map") return json({ generated_at: "2026-09-21T00:00:00", method: "rule", summary: {}, sections: [] });
+    if (key === "GET /alerts") return json([]);
+    if (key === "GET /plans") return json([]);
+    if (key === "GET /traffic") return json([]);
     return json({ error: { code: "NOT_FOUND", message: "nope" } }, 404);
   }));
   return calls;
@@ -68,13 +73,14 @@ describe("sign in", () => {
     expect(await screen.findByRole("heading", { name: "Sign in" })).toBeInTheDocument();
   });
 
-  it("signs in, sends the form the backend expects, and lands on Home", async () => {
+  it("signs in, sends the form the backend expects, and lands on Dashboard", async () => {
     const calls = fakeBackend({ who: "planner" });
     const user = userEvent.setup();
     renderApp("/");
     await signIn(user);
 
-    expect(await screen.findByRole("heading", { name: "Hello, Pia Planner" })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: "Dashboard" })).toBeInTheDocument();
+    expect(screen.getByText("Pia Planner")).toBeInTheDocument();
     const login = calls.find((c) => c.key === "POST /auth/login");
     expect(login.options.headers["Content-Type"]).toBe("application/x-www-form-urlencoded");
     expect(login.options.body).toBe("username=someone&password=secret-pass");
@@ -113,7 +119,8 @@ describe("saved sign-in", () => {
     localStorage.setItem("thinksync.token", "tok-saved");
     fakeBackend({ who: "viewer" });
     renderApp("/");
-    expect(await screen.findByRole("heading", { name: "Hello, viewer1" })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: "Dashboard" })).toBeInTheDocument();
+    expect(screen.getByText("viewer1")).toBeInTheDocument();
   });
 
   it("falls back to sign-in and forgets a token the server rejects", async () => {
@@ -140,7 +147,7 @@ describe("roles", () => {
     localStorage.setItem("thinksync.token", "t");
     fakeBackend({ who: "planner" });
     renderApp("/");
-    expect(await screen.findByRole("link", { name: "Plan a block" })).toBeInTheDocument();
+    expect((await screen.findAllByRole("link", { name: "Plan a block" })).length).toBeGreaterThan(0);
     expect(screen.getByText("Planner", { selector: ".role-chip" })).toBeInTheDocument();
   });
 
@@ -159,7 +166,6 @@ describe("roles", () => {
     renderApp("/");
     expect(await screen.findByText("Engineering team", { selector: ".role-chip" })).toBeInTheDocument();
     expect(screen.queryByRole("link", { name: "Plan a block" })).not.toBeInTheDocument();
-    expect(screen.getByText(/Update the status of Engineering tasks/)).toBeInTheDocument();
   });
 
   it("lets a Planner open the planning screen", async () => {
@@ -177,12 +183,12 @@ describe("roles", () => {
   });
 });
 
-describe("home page", () => {
-  it("reports that the server is connected", async () => {
+describe("dashboard shell", () => {
+  it("shows the notification bell badge for open alerts", async () => {
     localStorage.setItem("thinksync.token", "t");
     fakeBackend();
     renderApp("/");
-    expect(await screen.findByText(/Connected to/)).toBeInTheDocument();
+    expect(await screen.findByRole("link", { name: /Alerts \(0 open\)/ })).toBeInTheDocument();
   });
 });
 

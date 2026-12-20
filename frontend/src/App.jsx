@@ -2,8 +2,8 @@ import { Route, Routes } from "react-router-dom";
 import Layout from "./components/Layout";
 import { RequireLogin, RequirePlanner } from "./components/RouteGuards";
 import Alerts from "./pages/Alerts";
+import Dashboard from "./pages/Dashboard";
 import Health from "./pages/Health";
-import Home from "./pages/Home";
 import Login from "./pages/Login";
 import NotFound from "./pages/NotFound";
 import Optimize from "./pages/Optimize";
@@ -17,7 +17,7 @@ export default function App() {
       <Route path="/login" element={<Login />} />
       <Route element={<RequireLogin />}>
         <Route element={<Layout />}>
-          <Route index element={<Home />} />
+          <Route index element={<Dashboard />} />
           <Route path="tasks" element={<Tasks />} />
           <Route path="alerts" element={<Alerts />} />
           <Route path="health" element={<Health />} />
