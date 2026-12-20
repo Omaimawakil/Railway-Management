@@ -31,6 +31,7 @@ export const NAV_ITEMS = [
   { path: "/resources", label: "Resources", icon: "resources" },
   { path: "/optimize", label: "Plan a block", icon: "optimize", allow: ["Planner", "Admin"] },
   { path: "/plans", label: "Saved plans", icon: "plans" },
+  { path: "/reports", label: "Reports", icon: "reports" },
   { path: "/alerts", label: "Alerts", icon: "alerts" },
 ];
 

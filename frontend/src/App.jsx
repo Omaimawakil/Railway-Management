@@ -11,6 +11,7 @@ import Optimize from "./pages/Optimize";
 import PlanDetail from "./pages/PlanDetail";
 import Plans from "./pages/Plans";
 import Resources from "./pages/Resources";
+import Reports from "./pages/Reports";
 import Tasks from "./pages/Tasks";
 import Traffic from "./pages/Traffic";
 
@@ -26,6 +27,7 @@ export default function App() {
           <Route path="health" element={<Health />} />
           <Route path="blocks" element={<BlockCalendar />} />
           <Route path="resources" element={<Resources />} />
+          <Route path="reports" element={<Reports />} />
           <Route path="traffic" element={<Traffic />} />
           <Route path="plans" element={<Plans />} />
           <Route path="plans/:planId" element={<PlanDetail />} />
