@@ -5,6 +5,7 @@ import { HealthBadge } from "../components/Badges";
 import { DonutChart } from "../components/Charts";
 import { useApi } from "../hooks/useApi";
 import { formatPct, formatScore, sectionLabel } from "../utils/format";
+import "../styles/health.css";
 
 const DEPARTMENTS = ["Engineering", "S&T", "TRD"];
 const STATUSES = ["Critical", "At Risk", "Watch", "Healthy"];
@@ -24,7 +25,7 @@ export default function Health() {
   const setFilter = (name, value) => setFilters((f) => ({ ...f, [name]: value }));
 
   return (
-    <>
+    <div className="health-page">
       <h1>Section health</h1>
       <p className="lede">
         Every section ranked by risk, worst first.
@@ -32,8 +33,8 @@ export default function Health() {
       </p>
 
       {data && (
-        <div className="dash-grid-2" style={{ marginBottom: "1rem" }}>
-          <div className="cards" aria-label="Sections by status" style={{ marginBottom: 0 }}>
+        <div className="health-status-grid">
+          <div className="health-status-cards" aria-label="Sections by status">
             {STATUSES.map((s) => (
               <div className="card" key={s}>
                 <HealthBadge value={s} />
@@ -43,9 +44,10 @@ export default function Health() {
             ))}
           </div>
 
-          <section className="panel panel-wide" style={{ marginBottom: 0 }} aria-label="Health distribution">
+          <section className="panel panel-wide health-breakdown" aria-label="Health distribution">
             <h2 style={{ marginBottom: "0.5rem" }}>Status breakdown</h2>
             <DonutChart
+              hideLegendValues
               title="Sections by health status"
               centerValue={STATUSES.reduce((sum, s) => sum + (data.summary[s] ?? 0), 0)}
               centerLabel="Sections"
@@ -94,9 +96,13 @@ export default function Health() {
         {!data && loading && <p role="status">Loading section health…</p>}
         {data && sections.length === 0 && <p>No sections match these filters.</p>}
         {sections.length > 0 && (
-          <div className="table-wrap">
-            <table className="data">
+          <div className="table-wrap health-table-wrap">
+            <table className="data health-table">
               <caption>{sections.length} section{sections.length === 1 ? "" : "s"}, highest risk first</caption>
+              <colgroup>
+                <col className="health-col-section" /><col className="health-col-division" /><col className="health-col-status" />
+                <col className="health-col-risk" />{Array.from({ length: 6 }, (_, i) => <col key={i} className="health-col-number" />)}
+              </colgroup>
               <thead>
                 <tr>
                   <th scope="col">Section</th>
@@ -117,10 +123,10 @@ export default function Health() {
                     <th scope="row">{sectionLabel(s)}</th>
                     <td>{s.division || "–"}</td>
                     <td><HealthBadge value={s.status} /></td>
-                    <td>
-                      <span className="bar" aria-hidden="true"><span style={{ width: `${Math.min(100, Math.max(0, s.risk_index))}%` }} /></span>{" "}
-                      {formatScore(s.risk_index)}
-                    </td>
+                    <td><span className="health-risk">
+                      <span className="bar" aria-hidden="true"><span style={{ width: `${Math.min(100, Math.max(0, s.risk_index))}%` }} /></span>
+                      <span>{formatScore(s.risk_index)}</span>
+                    </span></td>
                     <td className="num">{s.open_tasks}</td>
                     <td className="num">{s.critical_open}</td>
                     <td className="num">{s.overdue_open}</td>
@@ -140,6 +146,6 @@ export default function Health() {
           </details>
         )}
       </section>
-    </>
+    </div>
   );
 }

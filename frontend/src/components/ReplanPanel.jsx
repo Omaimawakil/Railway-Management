@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
 import { api } from "../api/client";
 
 const TRIGGERS = [
@@ -11,8 +10,7 @@ const TRIGGERS = [
 const DEPARTMENTS = ["Engineering", "S&T", "TRD"];
 
 // Asks the backend to replan. The old plan becomes Superseded and the new plan opens on this same screen.
-export default function ReplanPanel({ plan }) {
-  const navigate = useNavigate();
+export default function ReplanPanel({ plan, onReplanned }) {
   const [trigger, setTrigger] = useState("late_train");
   const [blockedStart, setBlockedStart] = useState("");
   const [blockedEnd, setBlockedEnd] = useState("");
@@ -46,7 +44,7 @@ export default function ReplanPanel({ plan }) {
     setBusy(true);
     try {
       const next = await api("/replan", { method: "POST", json: body });
-      navigate(`/plans/${next.plan_id}`);
+      onReplanned(next);
     } catch (e) {
       setError(e.message);
     } finally {

@@ -7,7 +7,7 @@ from app.database import db
 from app.services import alert_service, data_service
 from app.services.data_service import update_task_status
 from app.schemas.task import Task, TaskStatusUpdate, UrgentTaskPage
-from app.auth.dependencies import get_current_user, require_roles
+from app.auth.dependencies import get_current_user, has_role, require_roles
 from app.exceptions import NotFoundError, ForbiddenError
 from app.utils.validators import ensure_section_exists
 
@@ -27,7 +27,7 @@ async def read_urgent_tasks(
     current_user: dict = Depends(get_current_user),
 ):
     """Most urgent open tasks first. Department users only ever see their own department."""
-    if current_user["role"] == DEPT_ROLE:
+    if has_role(current_user, DEPT_ROLE):
         if not current_user.get("department"):
             raise ForbiddenError("Your account has no department assigned")
         department = current_user["department"]  # ignore any client-supplied filter
@@ -61,7 +61,7 @@ async def patch_task_status(
         raise NotFoundError("Task", task_id)
 
     # A department user may only update tasks belonging to their own department.
-    if current_user["role"] == DEPT_ROLE and task.get("department") != current_user.get("department"):
+    if has_role(current_user, DEPT_ROLE) and task.get("department") != current_user.get("department"):
         raise ForbiddenError("You can only update tasks of your own department")
 
     matched, modified = await update_task_status(db, task_id, body.status)

@@ -1,19 +1,14 @@
-import { Navigate, Outlet, useLocation } from "react-router-dom";
+import { Outlet } from "react-router-dom";
 import { useAuth } from "../auth/AuthContext";
-import { canPlan } from "../auth/roles";
-import NotAllowed from "../pages/NotAllowed";
 
-// Everything inside needs a signed-in user.
+// Visitors without a token are treated as read-only viewers, never redirected to /login.
 export function RequireLogin() {
-  const { user, booting } = useAuth();
-  const location = useLocation();
-  if (booting) return <div className="splash" role="status">Checking your sign-in…</div>;
-  if (!user) return <Navigate to="/login" replace state={{ from: location.pathname }} />;
+  const { booting } = useAuth();
+  if (booting) return <div className="splash" role="status">Loading…</div>;
   return <Outlet />;
 }
 
-// Screens only Planners and Admins may open.
+// All sidebar pages are open to viewers (write controls inside are disabled by role).
 export function RequirePlanner() {
-  const { user } = useAuth();
-  return canPlan(user) ? <Outlet /> : <NotAllowed message="Only Planners and Admins can plan blocks. Ask a Planner to run the plan, then open it under Saved plans." />;
+  return <Outlet />;
 }

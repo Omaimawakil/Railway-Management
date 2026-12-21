@@ -35,6 +35,7 @@ copy .env.example .env           # then edit .env
 | `JWT_ALGORITHM` | `HS256` |
 | `ACCESS_TOKEN_EXPIRE_MINUTES` | Login lifetime, e.g. `60` |
 | `CORS_ORIGINS` | Comma-separated frontend URLs allowed to call the API |
+| `GUEST_ACCESS_ENABLED` | Set to `true` to allow read-only demo logins via `POST /api/auth/guest` (default `false`) |
 
 The app refuses to start, with a clear message, if `MONGO_URI`, `DB_NAME` or `JWT_SECRET_KEY` is missing.
 
@@ -88,6 +89,7 @@ All routes are under `/api` and need a login token except `POST /auth/login` and
 | Method | Path | Purpose | Who |
 |---|---|---|---|
 | POST | `/auth/login` | Get a token | anyone |
+| POST | `/auth/guest` | Get a read-only Viewer demo token (when `GUEST_ACCESS_ENABLED=true`) | anyone |
 | POST | `/auth/register` | Create a user | Admin |
 | GET | `/auth/me` | Current user, role, department | logged in |
 | GET | `/health` | Server check | anyone |
@@ -291,6 +293,7 @@ pytest                    # everything, about 2 minutes (includes the planner en
 * Passwords are stored as bcrypt hashes. Tokens are signed with `JWT_SECRET_KEY`.
 * CORS only allows the origins in `CORS_ORIGINS`.
 * Before any deployment: use a strong `JWT_SECRET_KEY`, delete `scripts/reset_password.py`, and restrict access to MongoDB.
+* For a public read-only demo deployment (e.g. Render), set `GUEST_ACCESS_ENABLED=true` and include the deployed frontend URL in `CORS_ORIGINS`. Keep `GUEST_ACCESS_ENABLED=false` locally if you prefer.
 
 ## 9. Project layout
 

@@ -3,7 +3,7 @@ from typing import List, Optional
 
 from fastapi import APIRouter, Depends, Query
 
-from app.auth.dependencies import get_current_user, require_roles
+from app.auth.dependencies import get_current_user, has_role, require_roles
 from app.database import db
 from app.exceptions import ForbiddenError, NotFoundError
 from app.schemas.alert import Alert, AlertRefreshResult, AlertStatus
@@ -27,7 +27,7 @@ async def alerts(
     current_user: dict = Depends(get_current_user),
 ):
     department = None
-    if current_user["role"] == DEPT_ROLE:
+    if has_role(current_user, DEPT_ROLE):
         department = current_user.get("department")
         if not department:
             raise ForbiddenError("Your account has no department assigned")
@@ -56,7 +56,7 @@ async def acknowledge_alert(
     if not alert:
         raise NotFoundError("Alert", alert_id)
 
-    if current_user["role"] == DEPT_ROLE and current_user.get("department") not in alert.get("departments", []):
+    if has_role(current_user, DEPT_ROLE) and current_user.get("department") not in alert.get("departments", []):
         raise ForbiddenError("You can only acknowledge alerts for your own department")
 
     updated = await alert_service.acknowledge_alert(db, alert_id, current_user["user_id"])

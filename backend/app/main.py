@@ -1,4 +1,5 @@
 import os
+from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -11,11 +12,19 @@ from app.routes import plans
 from app.routes.reports import router as reports_router
 from app.logging_config import setup_logging, log_requests
 from app.exceptions import register_exception_handlers
+from app.database import db
+from app.services.resource_summary_service import ensure_resource_summary_indexes
 
 setup_logging()
 
 
-app = FastAPI(title="ThinkSync Backend")
+@asynccontextmanager
+async def lifespan(app):
+    await ensure_resource_summary_indexes(db)
+    yield
+
+
+app = FastAPI(title="ThinkSync Backend", lifespan=lifespan)
 
 # Comma-separated list in .env, e.g. CORS_ORIGINS=http://localhost:3000,http://localhost:5173
 _origins = [o.strip() for o in os.getenv(

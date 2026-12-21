@@ -1,5 +1,4 @@
-import { render, screen } from "@testing-library/react";
-import userEvent from "@testing-library/user-event";
+import { render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import App from "../App";
@@ -30,6 +29,15 @@ beforeEach(() => {
 });
 
 describe("settings", () => {
+  it("shows the three user roles", async () => {
+    setup();
+    await screen.findByRole("heading", { name: "User roles" });
+    const table = screen.getByRole("table");
+    const rows = within(table).getAllByRole("row").slice(1);
+    expect(rows).toHaveLength(3);
+    expect(rows.map((row) => within(row).getByRole("rowheader").textContent)).toEqual(["Admin", "Planner", "Viewer"]);
+  });
+
   it("shows the profile and role capabilities", async () => {
     setup();
     expect(await screen.findByText("Ada Admin", { selector: "dd" })).toBeInTheDocument();
@@ -37,13 +45,12 @@ describe("settings", () => {
     expect(screen.getByText("Create users.")).toBeInTheDocument();
   });
 
-  it("applies and saves the selected theme", async () => {
+  it("keeps the dark theme when an old light preference exists", async () => {
+    localStorage.setItem("thinksync.theme", "light");
     setup();
-    const actor = userEvent.setup();
-    await actor.click(await screen.findByRole("button", { name: "Light" }));
-    expect(localStorage.getItem("thinksync.theme")).toBe("light");
-    expect(document.documentElement).toHaveAttribute("data-theme", "light");
-    await actor.click(screen.getByRole("button", { name: "Dark" }));
+    await screen.findByRole("heading", { name: "Profile" });
+    expect(screen.queryByRole("heading", { name: "Appearance" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Light" })).not.toBeInTheDocument();
     expect(document.documentElement).toHaveAttribute("data-theme", "dark");
   });
 

@@ -3,6 +3,7 @@ import { DonutChart, SimpleBarChart } from "../components/Charts";
 import { Icon } from "../components/Icons";
 import { useApi } from "../hooks/useApi";
 import { formatPct, formatScore } from "../utils/format";
+import "../styles/compact-text.css";
 
 function localDay(date) {
   return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
@@ -103,7 +104,7 @@ export default function Reports() {
   const [mode, setMode] = useState("weekly");
   const [ending, setEnding] = useState(() => localDay(now));
   const [month, setMonth] = useState(() => localDay(now).slice(0, 7));
-  return <>
+  return <div className="compact-text-page">
     <div className="page-header"><div className="page-header-left"><div className="page-header-icon"><Icon name="reports" size={22} /></div>
       <div><h1>Reports</h1><p className="lede">Review maintenance and traffic metrics by period.</p></div>
     </div></div>
@@ -119,5 +120,5 @@ export default function Reports() {
       </div>
     </section>
     <ReportData key={mode} mode={mode} period={mode === "weekly" ? ending : month} />
-  </>;
+  </div>;
 }

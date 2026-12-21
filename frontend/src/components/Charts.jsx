@@ -1,6 +1,6 @@
 // Lightweight plain-SVG charts so the bundle stays small and tests run without ResizeObserver shims.
 
-export function DonutChart({ segments, centerValue, centerLabel, title }) {
+export function DonutChart({ segments, centerValue, centerLabel, title, hideLegendValues = false }) {
   const total = segments.reduce((sum, s) => sum + (Number(s.value) || 0), 0);
   const r = 42;
   const c = 2 * Math.PI * r;
@@ -45,7 +45,7 @@ export function DonutChart({ segments, centerValue, centerLabel, title }) {
           <li key={seg.label}>
             <span className="legend-dot" style={{ background: seg.color }} aria-hidden="true" />
             <span className="legend-name">{seg.label}</span>
-            <span className="legend-val mono">{seg.value}</span>
+              {!hideLegendValues && <span className="legend-val mono">{seg.value}</span>}
           </li>
         ))}
       </ul>

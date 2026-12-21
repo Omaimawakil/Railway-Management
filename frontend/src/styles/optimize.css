@@ -1,0 +1,59 @@
+.optimize-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+.optimize-page .panel { max-width: none; margin: 0; background: #1a1a1a; border: 1px solid #2a2a2a; border-top-color: #383838; }
+.optimize-page .optimize-form-card { padding: 1rem 1.2rem; container-type: inline-size; min-width: 0; }
+.optimize-form-fields { border: 0; padding: 0; margin: 0; min-width: 0; }
+.optimize-fields-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.1rem; }
+.optimize-field { min-width: 0; }
+.optimize-field label { margin: 0 0 0.3rem; }
+.optimize-field input, .optimize-field select { width: 100%; min-width: 0; height: 40px; }
+.optimize-actions-row { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) auto; gap: 0.2rem 1.1rem; margin-top: 1rem; align-items: end; }
+.optimize-actions-row fieldset.optimize-departments { margin: 0; min-width: 0; }
+.optimize-checks { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+.optimize-window-help { margin: 0; align-self: center; }
+.optimize-generate { align-self: end; }
+.optimize-generate-help { grid-column: 3; margin: 0; text-align: right; }
+.optimize-form-fields > .message { margin: 0.75rem 0 0; }
+.generated-results { min-width: 0; display: grid; gap: 1rem; }
+.generated-results > .generated-section > select { width: 100%; min-width: 0; }
+#plan-details > summary { cursor: pointer; }
+.generated-header, .generated-card-heading { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; }
+.generated-header p, .generated-header h2, .generated-card-heading h3 { margin: 0; }
+.generated-card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: stretch; }
+.optimize-page .generated-plan-card { display: flex; flex-direction: column; gap: 0.75rem; min-width: 0; }
+.optimize-page .generated-recommended { border-color: var(--crimson); border-top-color: var(--crimson); box-shadow: inset 0 2px color-mix(in srgb, var(--crimson) 20%, transparent); }
+.generated-rec-badge, .generated-rec-heading { color: var(--silver); }
+.generated-rec-badge { border: 1px solid var(--crimson); background: color-mix(in srgb, var(--crimson) 10%, transparent); }
+.generated-metrics { margin: 0; display: grid; gap: 0.6rem; }
+.generated-metrics > div { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.2rem 0.5rem; }
+.generated-metrics dt { color: var(--muted); }
+.generated-metrics dd { margin: 0; overflow-wrap: anywhere; }
+.generated-bar { display: block; height: 5px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.generated-metrics .generated-bar { flex-basis: 100%; }
+.generated-bar > span { display: block; height: 100%; background: var(--silver); border-radius: inherit; }
+.generated-bar-rec > span { background: var(--crimson); }
+.generated-details { margin-top: auto; align-self: flex-start; text-decoration: none; }
+.generated-reasons { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.generated-reasons li { display: flex; align-items: flex-start; gap: 0.5rem; }
+.generated-reasons svg { flex: none; color: var(--muted); }
+.generated-footnote { margin: 0; }
+.generated-outline, .generated-skeleton { min-height: 5rem; border: 1px solid var(--line); border-radius: 12px; }
+.generated-outline { opacity: 0.5; }
+.generated-skeleton span { display: block; height: 0.75rem; margin: 0.5rem 0; border-radius: 4px; background: var(--panel-elevated); }
+.generated-skeleton span:first-child { width: 45%; }
+.generated-skeleton span:last-child { width: 70%; }
+@media (max-width: 1199px) {
+  .optimize-fields-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container (max-width: 760px) {
+  .optimize-actions-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .optimize-generate, .optimize-generate-help { grid-column: 1 / -1; }
+  .optimize-generate-help { text-align: center; }
+}
+@media (max-width: 759px) {
+  .optimize-fields-row, .optimize-actions-row { grid-template-columns: minmax(0, 1fr); }
+  .optimize-generate, .optimize-generate-help { grid-column: 1; width: 100%; }
+  .optimize-generate-help { text-align: left; }
+}
+@media (max-width: 899px) {
+  .generated-card-grid { grid-template-columns: minmax(0, 1fr); }
+}

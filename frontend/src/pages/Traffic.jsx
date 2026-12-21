@@ -3,6 +3,7 @@ import { api } from "../api/client";
 import { StatusBadge } from "../components/Badges";
 import Pager from "../components/Pager";
 import SectionSelect from "../components/SectionSelect";
+import "../styles/traffic.css";
 
 const PAGE_SIZE = 25;
 const BATCH_SIZE = 1000;
@@ -61,7 +62,7 @@ export default function Traffic() {
   const change = (setter) => (event) => { setter(event.target.value); setSkip(0); };
 
   return (
-    <>
+    <div className="traffic-page">
       <h1>Train traffic</h1>
       <p className="lede">Scheduled train movements and recorded delays.</p>
       <section className="panel panel-wide">
@@ -120,6 +121,6 @@ export default function Traffic() {
           </>
         )}
       </section>
-    </>
+    </div>
   );
 }

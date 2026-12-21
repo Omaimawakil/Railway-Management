@@ -1,0 +1,9 @@
+.traffic-page { font-size: 0.864rem; }
+.traffic-page > h1 { font-size: 1.395rem; }
+.traffic-page > .lede { font-size: 0.864rem; }
+.traffic-page .filters label { font-size: 0.81rem; }
+.traffic-page .filters select, .traffic-page .filters input { font-size: 0.864rem; }
+.traffic-page table.data { font-size: 0.828rem; }
+.traffic-page table.data caption { font-size: 0.828rem; }
+.traffic-page table.data thead th { font-size: 0.738rem; }
+.traffic-page table.data .badge { font-size: 0.72rem; }

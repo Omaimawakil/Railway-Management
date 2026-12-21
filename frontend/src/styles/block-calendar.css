@@ -1,0 +1,27 @@
+.block-calendar-title {
+  font-size: 22.32px;
+}
+
+.block-calendar-lede,
+.block-calendar-message,
+.block-calendar-controls .calendar-toolbar button,
+.block-calendar-controls .filters select,
+.block-calendar-controls .filters option {
+  font-size: 13.824px;
+}
+
+.block-calendar-controls .calendar-toolbar strong {
+  font-size: 12.16512px;
+}
+
+.block-calendar-controls .filters label {
+  font-size: 12.96px;
+}
+
+.block-calendar-summary .kpi-label {
+  font-size: 11.52px;
+}
+
+.block-calendar-summary .kpi-value {
+  font-size: 23.76px;
+}

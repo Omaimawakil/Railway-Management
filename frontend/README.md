@@ -68,3 +68,8 @@ So when the optimiser changes on the backend, keep the `PlanOut` response shape 
 - Every key in `summary` is shown automatically, so new numbers appear without a frontend change.
 - New fields are ignored until a screen is changed to show them. If the optimiser needs new inputs
   (for example a different `objective`), add them to the form in `src/pages/Optimize.jsx`.
+
+## Deployment notes
+
+- Set `GUEST_ACCESS_ENABLED=true` in the deployed backend environment (for example Render) to enable the "Continue as viewer" demo button, and keep it `false` locally if you prefer.
+- Backend `CORS_ORIGINS` must include the deployed frontend URL; frontend `VITE_API_URL` must point to the deployed backend `/api`.

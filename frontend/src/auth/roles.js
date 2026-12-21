@@ -1,27 +1,57 @@
 export const DEPARTMENT_ROLE = "Engineering/S&T/TRD";
+export const EDIT_TOOLTIP = "Sign in as a planner or admin to make changes.";
+
+function normalizeRole(roleOrUser) {
+  const raw = typeof roleOrUser === "string" ? roleOrUser : roleOrUser?.role;
+  return (raw || "").trim().toLowerCase();
+}
 
 // Short name shown next to the user's name.
 export function roleLabel(user) {
-  if (!user) return "";
+  if (!user) return "Viewer";
   if (user.role === DEPARTMENT_ROLE) return user.department ? `${user.department} team` : "Department user";
   return user.role;
 }
 
+export function canOptimize(roleOrUser) {
+  const role = normalizeRole(roleOrUser);
+  return role === "planner" || role === "admin";
+}
+
+export function canEdit(roleOrUser) {
+  const role = normalizeRole(roleOrUser);
+  return (
+    role === "planner" ||
+    role === "admin" ||
+    role === "engineering/s&t/trd" ||
+    role === "engineering" ||
+    role === "s&t" ||
+    role === "trd"
+  );
+}
+
 export function canPlan(user) {
-  return !!user && (user.role === "Planner" || user.role === "Admin");
+  return canOptimize(user);
 }
 
 // Matches the backend: only Admin and department users may change a task's status.
 export function canUpdateTasks(user) {
-  return !!user && (user.role === "Admin" || user.role === DEPARTMENT_ROLE);
+  const role = normalizeRole(user);
+  return (
+    role === "admin" ||
+    role === "engineering/s&t/trd" ||
+    role === "engineering" ||
+    role === "s&t" ||
+    role === "trd"
+  );
 }
 
 // Matches the backend: Planner, Admin and department users may acknowledge alerts.
 export function canAcknowledge(user) {
-  return !!user && (user.role === "Planner" || user.role === "Admin" || user.role === DEPARTMENT_ROLE);
+  return canEdit(user);
 }
 
-// Every screen in the app. `allow` is the list of roles that can open it (omit for everyone).
+// Every screen in the app. Every role (including viewers) can open every page in the sidebar.
 export const NAV_ITEMS = [
   { path: "/", label: "Dashboard", icon: "dashboard", end: true },
   { path: "/health", label: "Section health", icon: "health" },
@@ -29,15 +59,14 @@ export const NAV_ITEMS = [
   { path: "/tasks", label: "Urgent tasks", icon: "tasks" },
   { path: "/traffic", label: "Train traffic", icon: "traffic" },
   { path: "/resources", label: "Resources", icon: "resources" },
-  { path: "/optimize", label: "Plan a block", icon: "optimize", allow: ["Planner", "Admin"] },
-  { path: "/plans", label: "Saved plans", icon: "plans" },
+  { path: "/optimize", label: "Plan a block", icon: "optimize" },
   { path: "/reports", label: "Reports", icon: "reports" },
   { path: "/alerts", label: "Alerts", icon: "alerts" },
   { path: "/settings", label: "Settings", icon: "settings" },
 ];
 
-export function navFor(user) {
-  return NAV_ITEMS.filter((item) => !item.allow || (user && item.allow.includes(user.role)));
+export function navFor() {
+  return NAV_ITEMS;
 }
 
 // Plain-language list of what the signed-in user can do (matches the backend's rules).

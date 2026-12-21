@@ -8,6 +8,7 @@ import Pager from "../components/Pager";
 import SectionSelect from "../components/SectionSelect";
 import { useApi } from "../hooks/useApi";
 import { formatDate, formatOverdue, formatScore } from "../utils/format";
+import "../styles/tasks.css";
 
 const PAGE_SIZE = 20;
 const DEPARTMENTS = ["Engineering", "S&T", "TRD"];
@@ -56,13 +57,14 @@ export default function Tasks() {
   }
 
   return (
-    <>
+    <div className="tasks-page">
       <h1>Urgent tasks</h1>
       <p className="lede">
         Open Critical and High tasks, most urgent first.
         {isDepartmentUser ? ` You are seeing ${user.department} tasks only.` : ""}
       </p>
 
+      <div className="tasks-sections">
       <section className="panel panel-wide">
         <form className="filters" onSubmit={(e) => e.preventDefault()} aria-label="Filters">
           <div className="field">
@@ -90,8 +92,8 @@ export default function Tasks() {
       {error && <p className="message message-error" role="alert">{error}</p>}
 
       {data && items.length > 0 && (
-        <div className="dash-grid-2" style={{ marginBottom: "1rem" }}>
-          <div className="kpi-grid" aria-label="Urgent task summary" style={{ marginBottom: 0 }}>
+        <div className="tasks-summary">
+          <div className="kpi-grid" aria-label="Urgent task summary">
             <div className="kpi-card">
               <div className="kpi-body">
                 <div className="kpi-label">Total urgent</div>
@@ -118,9 +120,10 @@ export default function Tasks() {
             </div>
           </div>
 
-          <section className="panel panel-wide" style={{ marginBottom: 0 }} aria-label="Tasks by department">
+          <section className="panel panel-wide tasks-breakdown" aria-label="Tasks by department">
             <h2 style={{ marginBottom: "0.5rem" }}>By department (this page)</h2>
             <DonutChart
+              hideLegendValues
               title="Urgent tasks by department"
               centerValue={items.length}
               centerLabel="On page"
@@ -194,6 +197,7 @@ export default function Tasks() {
           <Pager skip={skip} limit={PAGE_SIZE} count={items.length} total={data.total} onSkip={setSkip} busy={loading} />
         )}
       </section>
-    </>
+      </div>
+    </div>
   );
 }

@@ -7,6 +7,7 @@ import Pager from "../components/Pager";
 import SectionSelect from "../components/SectionSelect";
 import { useApi } from "../hooks/useApi";
 import { formatDate } from "../utils/format";
+import "../styles/compact-text.css";
 
 const PAGE_SIZE = 25;
 const STATUS_OPTIONS = [
@@ -72,7 +73,7 @@ export default function Alerts() {
   }
 
   return (
-    <>
+    <div className="compact-text-page">
       <h1>Alerts</h1>
       <p className="lede">
         Critical overdue tasks and blocks that ran over. Acknowledge an alert once someone is handling it.
@@ -200,6 +201,6 @@ export default function Alerts() {
           <Pager skip={skip} limit={PAGE_SIZE} count={items.length} hasMore={hasMore} onSkip={setSkip} busy={loading} />
         )}
       </section>
-    </>
+    </div>
   );
 }

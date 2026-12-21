@@ -54,3 +54,43 @@ def test_only_admin_can_register_users(client, auth):
     new = {"username": "newuser", "password": "Pass12345", "role": "Viewer"}
     assert client.post("/api/auth/register", json=new, headers=auth["planner"]).status_code == 403
     assert client.post("/api/auth/register", json=new, headers=auth["viewer"]).status_code == 403
+
+
+def test_guest_disabled_by_default(client, monkeypatch):
+    monkeypatch.delenv("GUEST_ACCESS_ENABLED", raising=False)
+    r = client.post("/api/auth/guest")
+    assert r.status_code == 403
+    assert r.json()["error"]["code"] == "FORBIDDEN"
+
+
+def test_guest_login_reads_and_blocks_writes(client, monkeypatch):
+    monkeypatch.setenv("GUEST_ACCESS_ENABLED", "true")
+    r = client.post("/api/auth/guest")
+    assert r.status_code == 200
+    body = r.json()
+    assert body["role"] == "Viewer"
+    assert body["access_token"]
+    headers = {"Authorization": f"Bearer {body['access_token']}"}
+
+    me = client.get("/api/auth/me", headers=headers)
+    assert me.status_code == 200
+    me_body = me.json()
+    assert me_body["role"] == "Viewer"
+    assert me_body["full_name"] == "Guest viewer"
+    assert me_body["username"] == "guest_viewer"
+
+    # Guest can read
+    for path in ("/api/dashboard", "/api/tasks/urgent", "/api/plans", "/api/alerts"):
+        assert client.get(path, headers=headers).status_code == 200, path
+
+    # Guest cannot write anywhere
+    assert client.post("/api/optimize", json={}, headers=headers).status_code == 403
+    assert client.post("/api/replan", json={}, headers=headers).status_code == 403
+    assert client.patch("/api/tasks/T-1/status", json={"status": "Completed"}, headers=headers).status_code == 403
+    assert client.post("/api/alerts/refresh", headers=headers).status_code == 403
+    assert client.post("/api/alerts/ALT-1/acknowledge", headers=headers).status_code == 403
+    assert client.post("/api/auth/register", json={"username": "x", "password": "Password1", "role": "Viewer"}, headers=headers).status_code == 403
+
+    # /auth/login cannot be used with the guest username
+    assert client.post("/api/auth/login", data={"username": "guest_viewer", "password": ""}).status_code in (400, 401)
+    assert client.post("/api/auth/login", data={"username": "guest_viewer", "password": PASSWORD}).status_code == 401

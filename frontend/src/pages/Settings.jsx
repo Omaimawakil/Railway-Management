@@ -1,22 +1,10 @@
-import { useState } from "react";
 import { capabilitiesFor, roleLabel } from "../auth/roles";
-import { Icon } from "../components/Icons";
 import { useApi } from "../hooks/useApi";
+import "../styles/compact-text.css";
 
 export default function Settings() {
   const { data: user, loading, error } = useApi("/auth/me");
-  const [theme, setTheme] = useState(() => localStorage.getItem("thinksync.theme") === "light" ? "light" : "dark");
-
-  function changeTheme(value) {
-    setTheme(value);
-    localStorage.setItem("thinksync.theme", value);
-    document.documentElement.setAttribute("data-theme", value);
-  }
-
-  return <>
-    <div className="page-header"><div className="page-header-left"><div className="page-header-icon"><Icon name="settings" size={22} /></div>
-      <div><h1>Settings</h1><p className="lede">Your profile and display preferences.</p></div>
-    </div></div>
+  return <div className="compact-text-page">
     {loading && <p role="status">Loading profile…</p>}
     {error && <p className="message message-error" role="alert">{error}</p>}
     {!loading && !error && !user && <p>No profile returned.</p>}
@@ -33,11 +21,37 @@ export default function Settings() {
         <ul className="plain-list">{capabilitiesFor(user).map((item) => <li key={item}>{item}</li>)}</ul>
       </section>
     </div>}
-    <section className="panel panel-wide"><h2>Appearance</h2>
-      <div className="tabs" role="group" aria-label="Theme">
-        {["dark", "light"].map((value) => <button key={value} type="button" className={`tab${theme === value ? " tab-active" : ""}`}
-          aria-pressed={theme === value} onClick={() => changeTheme(value)}>{value === "dark" ? "Dark" : "Light"}</button>)}
+    <section className="panel panel-wide">
+      <h2>User roles</h2>
+      <p className="muted">What each type of user can do in ThinkSync.</p>
+      <div className="table-wrap">
+        <table className="data">
+          <thead><tr>
+            <th scope="col">Role</th><th scope="col">Who it is for</th>
+            <th scope="col">What they can do</th><th scope="col">What they cannot do</th>
+          </tr></thead>
+          <tbody>
+            <tr>
+              <th scope="row"><span className="badge sev-info">Admin</span></th>
+              <td>Project team or system owner</td>
+              <td>View all data<br />Plan and replan blocks<br />Update tasks and acknowledge alerts</td>
+              <td>No restrictions</td>
+            </tr>
+            <tr>
+              <th scope="row"><span className="badge sev-info">Planner</span></th>
+              <td>Maintenance planners</td>
+              <td>Generate and compare plans<br />Replan when conditions change<br />Update task statuses</td>
+              <td>Create users or manage settings</td>
+            </tr>
+            <tr>
+              <th scope="row"><span className="badge sev-info">Viewer</span></th>
+              <td>Demo visitors and read-only users</td>
+              <td>View dashboards and data<br />Browse tasks, sections and plans</td>
+              <td>Plan or replan blocks<br />Update tasks or acknowledge alerts<br />Create users</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
-  </>;
+  </div>;
 }

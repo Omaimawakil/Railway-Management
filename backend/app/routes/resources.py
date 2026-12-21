@@ -4,8 +4,15 @@ from app.database import db
 from app.services import data_service
 from app.auth.dependencies import get_current_user
 from app.utils.validators import ensure_section_exists
+from app.schemas.resource_summary import ResourceSummary
+from app.services.resource_summary_service import get_resource_summary
 
 router = APIRouter()
+
+
+@router.get("/resources/summary", response_model=ResourceSummary)
+async def read_resource_summary(current_user: dict = Depends(get_current_user)):
+    return await get_resource_summary(db)
 
 
 @router.get("/resources")

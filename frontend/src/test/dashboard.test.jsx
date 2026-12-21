@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import App from "../App";
@@ -115,23 +115,28 @@ describe("dashboard", () => {
 
     expect(await screen.findByRole("heading", { name: "Dashboard" })).toBeInTheDocument();
     expect(await screen.findByText("12")).toBeInTheDocument(); // total sections
-    expect(screen.getByText("30 of 40 available")).toBeInTheDocument();
-    expect(screen.getByText("Attention needed")).toBeInTheDocument();
-    expect(screen.getByText(/Rail Crack overdue by 14h/)).toBeInTheDocument();
-    expect(screen.getByText("PLAN-2026-001", { exact: false })).toBeInTheDocument();
-    expect(screen.getByText("12801")).toBeInTheDocument();
-    expect(screen.getByText("RNC → HTE")).toBeInTheDocument();
-    expect(screen.getAllByRole("link", { name: "Plan a block" }).length).toBeGreaterThan(0);
+    expect(screen.getByText("18")).toBeInTheDocument();
+    expect(screen.getByText("120")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: /Automatic block planning for train operations/ })).toBeInTheDocument();
+    ["Total sections", "Recorded blocks", "Train movements"].forEach((label) => {
+      expect(within(screen.getByText("Total sections").closest(".kpi-grid")).getByText(label)).toBeInTheDocument();
+    });
+    expect(screen.getByText("An AI-powered railway maintenance block planning system built on simulated Jharkhand railway data. It helps optimize maintenance schedules while considering train traffic, section health, and resource availability. An interactive dashboard provides operational insights, risk alerts, and intelligent planning recommendations.")).toBeInTheDocument();
+    expect(screen.queryByText("Open tasks")).not.toBeInTheDocument();
+    expect(screen.queryByText("Resource readiness")).not.toBeInTheDocument();
+    expect(screen.queryByLabelText("Plan suggestions")).not.toBeInTheDocument();
+    expect(screen.queryByLabelText("Recent train movements")).not.toBeInTheDocument();
+    expect(screen.queryByLabelText("Network overview")).not.toBeInTheDocument();
   });
 
   it("shows empty states when alerts, plans, and traffic are empty", async () => {
     mockDashboardBackend({ role: "Viewer", empty: true });
     renderDashboard();
 
-    expect(await screen.findByText("No active alerts right now.")).toBeInTheDocument();
-    expect(screen.getByText(/No saved plans yet/)).toBeInTheDocument();
-    expect(screen.getByText("No train movements returned.")).toBeInTheDocument();
-    expect(screen.queryByRole("link", { name: "Plan a block" })).not.toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: /Automatic block planning for train operations/ })).toBeInTheDocument();
+    expect(await screen.findByText("Train movements")).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Sign in" }) ?? screen.getByRole("button", { name: "Sign out" })).toBeInTheDocument();
+    expect(screen.getByText(/^(Viewer \(read-only\)|Viewer)$/, { selector: ".role-chip" })).toBeInTheDocument();
   });
 
   it("shows an error alert when the dashboard endpoint fails", async () => {

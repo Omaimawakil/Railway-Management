@@ -1,9 +1,12 @@
 import { useState } from "react";
+import { motion, useReducedMotion } from "motion/react";
 import { Navigate, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../auth/AuthContext";
-import TrackDiagram from "../components/TrackDiagram";
+import LoginTrack from "../components/LoginTrack";
+import "../styles/login.css";
 
 export default function Login() {
+  const reduce = useReducedMotion();
   const { user, booting, notice, login } = useAuth();
   const navigate = useNavigate();
   const location = useLocation();
@@ -13,7 +16,7 @@ export default function Login() {
   const [busy, setBusy] = useState(false);
 
   if (booting) return <div className="splash" role="status">Checking your sign-in…</div>;
-  if (user) return <Navigate to="/" replace />;
+  if (user && !user.is_guest) return <Navigate to="/" replace />;
 
   async function submit(event) {
     event.preventDefault();
@@ -29,12 +32,21 @@ export default function Login() {
   }
 
   return (
-    <div className="login">
-      <section className="login-hero">
-        <h1>ThinkSync</h1>
-        <p className="login-tag">Plan maintenance blocks around the trains.</p>
-        <TrackDiagram />
-        <p className="login-fine">Prototype on simulated Jharkhand railway data.</p>
+    <div className="login-screen">
+      <section className="login-intro">
+        <div className="login-intro-content">
+          <h1 aria-label="Plan maintenance blocks.">
+            {["Plan", "maintenance", "blocks"].map((word, i) => (
+              <span className="login-word-mask" aria-hidden="true" key={word}>
+                <motion.span className="login-word-rise" initial={reduce ? false : { y: "110%" }} animate={{ y: 0 }}
+                  transition={{ duration: reduce ? 0 : 0.9, delay: reduce ? 0 : i * 0.09, ease: [0.16, 1, 0.3, 1] }}>{word}</motion.span>
+                {i === 2 && <motion.span className="login-word-rise login-period" initial={reduce ? false : { y: "110%" }} animate={{ y: 0 }}
+                  transition={{ duration: reduce ? 0 : 0.9, delay: reduce ? 0 : 0.27, ease: [0.16, 1, 0.3, 1] }}>.</motion.span>}
+              </span>
+            ))}
+          </h1>
+          <LoginTrack />
+        </div>
       </section>
 
       <section className="login-panel">
@@ -54,8 +66,11 @@ export default function Login() {
           <button type="submit" className="btn btn-primary" disabled={busy || !username.trim() || !password}>
             {busy ? "Signing in…" : "Sign in"}
           </button>
+
+          <p className="login-demo-hint">The demo server may take a moment to wake up.</p>
         </form>
       </section>
+      <footer className="login-footer">Model on Simulated Jharkhand railway data</footer>
     </div>
   );
 }

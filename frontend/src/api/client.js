@@ -3,14 +3,31 @@ export const API_URL = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8000/a
 
 let token = null;
 let onUnauthorized = () => {};
+let onForbidden = () => {};
+let onRefreshGuest = null;
+let pendingGuestRefresh = null;
+
+export function getToken() {
+  return token;
+}
 
 export function setToken(value) {
   token = value;
 }
 
-// Called when the server says 401 while we hold a token (expired or invalid login).
+// Called when the server says 401 (expired/invalid token or unauthenticated write).
 export function setUnauthorizedHandler(fn) {
   onUnauthorized = fn || (() => {});
+}
+
+// Called when the server says 403 (authenticated or guest lacks permission).
+export function setForbiddenHandler(fn) {
+  onForbidden = fn || (() => {});
+}
+
+// Called once when a guest token expires (401) to fetch a fresh guest token and retry.
+export function setGuestRefreshHandler(fn) {
+  onRefreshGuest = fn || null;
 }
 
 export class ApiError extends Error {
@@ -44,7 +61,7 @@ function messageFrom(data, fallback) {
   return fallback;
 }
 
-export async function api(path, { method = "GET", json, form, params, auth = true } = {}) {
+export async function api(path, { method = "GET", json, form, params, auth = true, handleAuthError = true, _retried = false } = {}) {
   const headers = {};
   let body;
   if (json !== undefined) {
@@ -71,8 +88,21 @@ export async function api(path, { method = "GET", json, form, params, auth = tru
     data = null;
   }
 
+  const isWrite = method.toUpperCase() !== "GET" && method.toUpperCase() !== "HEAD";
   if (!response.ok) {
-    if (response.status === 401 && auth && token) onUnauthorized();
+    if (response.status === 401 && auth && !_retried && onRefreshGuest) {
+      if (!pendingGuestRefresh) {
+        pendingGuestRefresh = Promise.resolve(onRefreshGuest()).finally(() => {
+          pendingGuestRefresh = null;
+        });
+      }
+      const refreshed = await pendingGuestRefresh;
+      if (refreshed) {
+        return api(path, { method, json, form, params, auth, handleAuthError, _retried: true });
+      }
+    }
+    if (response.status === 401 && auth && handleAuthError && isWrite) onUnauthorized(Boolean(token));
+    if (response.status === 403 && auth && handleAuthError && isWrite) onForbidden();
     throw new ApiError(
       response.status,
       (data && data.error && data.error.code) || "ERROR",

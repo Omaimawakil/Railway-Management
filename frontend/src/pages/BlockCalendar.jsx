@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { StatusBadge } from "../components/Badges";
 import { useApi } from "../hooks/useApi";
+import "../styles/block-calendar.css";
 
 const BATCH = 1000;
 const DAY = 86400000;
@@ -12,9 +13,9 @@ function BlockPage({ skip, onPage }) {
   useEffect(() => {
     if (!loading && !error && Array.isArray(data)) onPage(skip, data);
   }, [data, loading, error, skip, onPage]);
-  if (error) return <p className="message message-error" role="alert">{error}</p>;
-  if (loading) return <p role="status">Loading blocks…</p>;
-  if (!Array.isArray(data)) return <p className="message message-error" role="alert">Unexpected blocks response.</p>;
+  if (error) return <p className="message message-error block-calendar-message" role="alert">{error}</p>;
+  if (loading) return <p className="block-calendar-message" role="status">Loading blocks…</p>;
+  if (!Array.isArray(data)) return <p className="message message-error block-calendar-message" role="alert">Unexpected blocks response.</p>;
   return data.length === BATCH ? <BlockPage skip={skip + BATCH} onPage={onPage} /> : null;
 }
 
@@ -114,11 +115,11 @@ export default function BlockCalendar() {
 
   return (
     <>
-      <h1>Block calendar</h1>
-      <p className="lede">Read-only weekly view of recorded blocks.</p>
+      <h1 className="block-calendar-title">Block calendar</h1>
+      <p className="lede block-calendar-lede">Read-only weekly view of recorded blocks.</p>
       <BlockPage skip={0} onPage={onPage} />
-      {showingLatest && <p className="message message-info" role="status">No blocks were recorded this week. Showing the latest recorded week.</p>}
-      <section className="panel panel-wide">
+      {showingLatest && <p className="message message-info block-calendar-message" role="status">No blocks were recorded this week. Showing the latest recorded week.</p>}
+      <section className="panel panel-wide block-calendar-controls">
         <div className="calendar-toolbar">
           <button className="btn btn-quiet" onClick={() => moveWeek(week - 7 * DAY)}>Previous week</button>
           <button className="btn btn-quiet" onClick={() => moveWeek(weekStart(today()))}>Today</button>
@@ -138,7 +139,7 @@ export default function BlockCalendar() {
         </form>
       </section>
       {complete && <>
-        <section className="kpi-grid" aria-label="Weekly block summary">
+        <section className="kpi-grid block-calendar-summary" aria-label="Weekly block summary">
           <div className="kpi-card"><div className="kpi-body"><div className="kpi-label">Blocks this week</div><div className="kpi-value">{inWeek.length}</div></div></div>
           {hasOutcomes && planned > 0 && <div className="kpi-card"><div className="kpi-body"><div className="kpi-label">Planned</div><div className="kpi-value">{planned}</div></div></div>}
           {hasOutcomes && <div className="kpi-card"><div className="kpi-body"><div className="kpi-label">Completed</div><div className="kpi-value">{completed}</div></div></div>}
