@@ -55,4 +55,4 @@ app.include_router(traffic.router, prefix="/api")
 
 @app.get("/api/health")
 def health_check():
-    return {"status": "ok"}
+    return {"status": "ok", "ok": True}
